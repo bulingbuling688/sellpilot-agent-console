@@ -180,6 +180,11 @@ def index() -> HTMLResponse:
     return HTMLResponse(html)
 
 
+@app.head("/")
+def index_head() -> HTMLResponse:
+    return HTMLResponse("")
+
+
 @app.get("/health")
 def health() -> dict[str, str]:
     return {"status": "ok"}
