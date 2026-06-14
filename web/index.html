@@ -1,0 +1,342 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>SellPilot SKU 诊断报告工作台</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-mark">◆</div>
+        <div class="brand-name">SellPilot</div>
+      </div>
+
+      <div class="nav-title">场景模板</div>
+      <nav class="nav-list">
+        <button class="nav-item active" data-template="SKU 诊断（通用版）">⌾ <span>SKU 诊断（通用版）</span></button>
+        <button class="nav-item" data-template="流量下滑分析">⌂ <span>流量下滑分析</span></button>
+        <button class="nav-item" data-template="转化率优化建议">⌁ <span>转化率优化建议</span></button>
+        <button class="nav-item" data-template="差评归因分析">▣ <span>差评归因分析</span></button>
+        <button class="nav-item" data-template="新品冷启动诊断">✧ <span>新品冷启动诊断</span></button>
+        <button class="nav-item" data-template="广告效果复盘">◌ <span>广告效果复盘</span></button>
+      </nav>
+
+      <div class="sku-section-head">
+        <div class="nav-title">我的 SKU 列表</div>
+        <label class="search-box">⌕ <input id="skuSearch" placeholder="搜索 SKU / ASIN / 标题" /></label>
+      </div>
+      <div id="skuList" class="sku-list"></div>
+
+      <div class="sidebar-bottom">
+        <button class="nav-item" data-drawer="我的报告">▤ <span>我的报告</span></button>
+        <button class="nav-item" data-drawer="数据源管理">▦ <span>数据源管理</span></button>
+        <button class="nav-item" data-drawer="集成与凭证">⌘ <span>集成与凭证</span></button>
+        <button class="nav-item" data-drawer="团队与权限">♙ <span>团队与权限</span></button>
+        <button class="nav-item" data-drawer="设置">⚙ <span>设置</span></button>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div class="crumb">
+          <strong>SKU 诊断报告工作台</strong>
+          <span>/</span>
+          <span id="headerSku">加载中</span>
+          <span id="healthPill" class="health-pill">健康 --</span>
+        </div>
+        <div class="top-actions">
+          <button id="dateBtn" class="date-btn">2026-02-01 ~ 2026-04-30　▣</button>
+          <button id="runWorkflowBtn" class="primary-btn run-workflow-btn">运行完整诊断</button>
+          <button id="rerunBtn" class="outline-btn">⟳ 重新诊断</button>
+          <button id="shareBtn" class="outline-btn">↗ 分享</button>
+          <button id="moreBtn" class="icon-btn">•••</button>
+        </div>
+      </header>
+
+      <div class="tabsbar">
+        <div></div>
+        <nav class="tabs">
+          <button class="tab active" data-view="report">报告</button>
+          <button class="tab" data-view="trace">Trace</button>
+          <button class="tab" data-view="data">数据</button>
+        </nav>
+        <button id="exportTop" class="primary-btn">⇩ 导出报告 ▾</button>
+      </div>
+
+      <section id="mainPanel" class="main-panel" data-active-view="report">
+        <section id="reportSection" class="main-view report-view is-active" data-view-panel="report">
+      <section class="hero-grid">
+        <article class="card diagnosis-card">
+          <div class="agent-status-line">
+            <span id="agentStatusDot" class="agent-dot"></span>
+            <span id="agentStatusText">Agent 诊断中</span>
+            <button id="agentRuntimeBtn" class="agent-link">查看运行上下文</button>
+          </div>
+          <div id="diagnosisCardLabel" class="card-label">Agent 主诊断</div>
+          <div class="issue-line">
+            <h1 id="mainIssue">--</h1>
+            <span class="severity">P0 严重</span>
+          </div>
+          <p id="summaryText" class="summary-text"></p>
+          <div class="diagnosis-time">诊断时间：2026-04-16 14:32:21</div>
+        </article>
+
+        <article class="card metrics-strip" id="metricsStrip"></article>
+
+        <article class="card score-card">
+          <div class="card-label">综合健康度</div>
+          <div class="score-value"><span id="scoreValue">--</span><small>/100</small></div>
+          <div class="score-track"><div id="scoreFill" class="score-fill"></div></div>
+          <div class="score-note">较上期 -8 ↓</div>
+        </article>
+      </section>
+
+      <section class="agent-grid">
+        <article class="card agent-command-card">
+              <div id="agentMissionTitle" class="section-title">Agent 任务控制台</div>
+          <div id="agentMission" class="agent-mission"></div>
+        </article>
+        <article class="card agent-plan-card">
+              <div id="agentPlanTitle" class="section-title">自主规划 Planner</div>
+          <div id="agentPlan" class="agent-plan"></div>
+        </article>
+        <article class="card agent-tool-card">
+              <div id="agentToolsTitle" class="section-title">工具调用 Tool Use</div>
+          <div id="agentTools" class="agent-tools"></div>
+        </article>
+      </section>
+
+      <section id="workflowSection" class="card workflow-card">
+        <div class="workflow-head">
+          <div>
+            <div class="section-title">Agent 自动运行中心</div>
+            <div id="workflowSubtitle" class="workflow-subtitle">从业务异常触发，到证据归因、报告生成和人工确认</div>
+          </div>
+          <div class="workflow-head-actions">
+            <span id="workflowState" class="workflow-state">待运行</span>
+            <button id="workflowStartBtn" class="primary-btn workflow-start-btn">启动 Agent</button>
+          </div>
+        </div>
+        <div class="workflow-brief">
+          <div class="workflow-brief-item">
+            <span>任务输入</span>
+            <strong id="workflowInput">当前 SKU 经营异常</strong>
+            <p id="workflowInputMeta">等待读取指标监控信号</p>
+          </div>
+          <div class="workflow-brief-item">
+            <span>Agent 产物</span>
+            <strong id="workflowOutput">证据链 + 运营动作 + 报告草稿</strong>
+            <p id="workflowOutputMeta">自动生成，可追溯，可人工确认</p>
+          </div>
+          <div class="workflow-brief-item">
+            <span>企业边界</span>
+            <strong>只建议，不自动改价/改 Listing</strong>
+            <p>所有 P0/P1 动作进入人审队列</p>
+          </div>
+        </div>
+        <div id="workflowSteps" class="workflow-steps"></div>
+        <div id="workflowRunGrid" class="workflow-run-grid is-hidden">
+          <div class="workflow-panel">
+            <div class="workflow-panel-head">
+              <span>实时执行事件</span>
+              <b id="workflowTimer">00:00</b>
+            </div>
+            <div id="workflowLog" class="workflow-log"></div>
+          </div>
+          <div class="workflow-panel handoff-panel">
+            <div class="workflow-panel-head">
+              <span>人审交接</span>
+              <b id="handoffStatus">待运行</b>
+            </div>
+            <div id="handoffSummary" class="handoff-summary">Agent 跑完诊断后，会把优化动作交给运营负责人确认。</div>
+            <div class="handoff-actions">
+              <button id="approveWorkflowBtn" class="primary-btn">确认进入本周迭代</button>
+              <button id="rejectWorkflowBtn" class="outline-btn">驳回并重新规划</button>
+              <button id="runtimeInlineBtn" class="outline-btn">查看运行上下文</button>
+            </div>
+          </div>
+        </div>
+        <div id="resultPackage" class="result-package is-hidden">
+          <div class="result-package-head">
+            <div>
+              <div class="result-kicker">Agent 结果包</div>
+              <h3 id="resultTitle">等待 Agent 生成诊断结果</h3>
+            </div>
+            <span id="resultStatus" class="result-status">未生成</span>
+          </div>
+          <div class="result-grid">
+            <div class="result-cell">
+              <span>主问题</span>
+              <strong id="resultIssue">--</strong>
+            </div>
+            <div class="result-cell">
+              <span>证据数量</span>
+              <strong id="resultEvidenceCount">--</strong>
+            </div>
+            <div class="result-cell">
+              <span>待办动作</span>
+              <strong id="resultActionCount">--</strong>
+            </div>
+            <div class="result-cell">
+              <span>下一步</span>
+              <strong id="resultNextStep">等待运营确认</strong>
+            </div>
+          </div>
+          <div class="result-actions">
+            <button id="resultReviewBtn" class="primary-btn">确认进入本周迭代</button>
+            <button id="resultEvidenceBtn" class="outline-btn">查看证据链</button>
+            <button id="resultRuntimeBtn" class="outline-btn">查看运行上下文</button>
+          </div>
+        </div>
+      </section>
+
+          <div class="panel-head">
+            <div>
+              <div id="reportPanelTitle" class="section-title">报告</div>
+              <p>Agent 生成的诊断结论、证据链、优化动作和验证指标</p>
+            </div>
+            <button id="allActionsLink" class="outline-btn compact">查看全部动作（<span id="actionCount">0</span>）→</button>
+          </div>
+          <div class="card report-card">
+            <div id="reportTitle" class="report-title">诊断结论与建议 <span>（报告内容编辑区）</span></div>
+            <div class="report-grid">
+              <article class="report-block conclusion-block">
+                <h3>1. 诊断结论</h3>
+                <div class="mini-severity">P0　主问题</div>
+                <h2 id="reportIssue">--</h2>
+                <p id="reportSummary"></p>
+              </article>
+              <article class="report-block">
+                <h3>2. 证据链 <span>（核心因果链路）</span></h3>
+                <div id="reasonFlow" class="reason-flow"></div>
+                <a id="fullEvidenceLink" class="more-link">查看完整证据链（<span id="evidenceCount">0</span> 条） →</a>
+              </article>
+              <article class="report-block">
+                <h3>3. 优化动作 <span>（按优先级）</span></h3>
+                <div id="actionList" class="action-list"></div>
+              </article>
+              <article class="report-block next-block">
+                <h3>4. 下周验证指标</h3>
+                <ul>
+                  <li>CTR（目标 ≥ 1.00%）</li>
+                  <li>转化率（目标 ≥ 4.20%）</li>
+                  <li>加购率（目标 ≥ 7.00%）</li>
+                  <li>退货率（目标 ≤ 4.00%）</li>
+                  <li>差评率（目标 ≤ 2.50%）</li>
+                </ul>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section id="traceEvidenceSection" class="main-view trace-view is-hidden" data-view-panel="trace">
+          <div class="panel-head">
+            <div>
+              <div class="section-title">Trace</div>
+              <p>Agent 的执行链路、工具调用、证据归因和可追溯上下文</p>
+            </div>
+            <button id="traceDetailLink" class="outline-btn compact">查看详细 Trace →</button>
+          </div>
+          <div class="work-grid">
+            <article class="card trace-card">
+              <div class="section-title">Agent 执行 Trace</div>
+              <div id="traceList" class="trace-list"></div>
+              <div class="trace-footer">
+                <span>总耗时 01:17　Tokens 128,542　调用模型 DeepSeek V4 Flash</span>
+              </div>
+            </article>
+
+            <article class="card evidence-card">
+              <div class="evidence-head">
+                <div class="section-title">证据看板</div>
+                <button id="allEvidenceBtn" class="outline-btn compact">全部证据 →</button>
+              </div>
+              <div class="evidence-tabs">
+                <button class="active" data-evidence="metrics">订单指标 (12)</button>
+                <button data-evidence="reviews">评论片段 (40)</button>
+                <button data-evidence="competitors">竞品 Listing (3)</button>
+                <button data-evidence="fields">商品字段 (6)</button>
+              </div>
+              <div id="evidenceStats" class="evidence-stats"></div>
+              <div class="evidence-bottom">
+                <div class="finding-box">
+                  <div class="finding-title">关键发现</div>
+                  <ul id="findingList"></ul>
+                </div>
+                <div class="review-box">
+                  <div class="finding-title">评论片段（负面）</div>
+                  <div id="reviewList"></div>
+                  <a id="moreReviewsLink" class="more-link">查看更多 →</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section id="dataSection" class="main-view data-view is-hidden" data-view-panel="data">
+          <div class="panel-head">
+            <div>
+              <div class="section-title">数据</div>
+              <p>诊断使用的经营指标、评论、竞品 Listing 和订单明细</p>
+            </div>
+            <span id="dataSourceStatus" class="workflow-state done">数据已同步</span>
+          </div>
+          <div class="card data-card">
+            <div class="data-tabs">
+              <button class="active" data-table="weekly_metrics">经营指标</button>
+              <button data-table="reviews">用户评论</button>
+              <button data-table="competitors">竞品 Listing</button>
+              <button data-table="orders">订单记录</button>
+            </div>
+            <div id="dataPreview" class="table-wrap"></div>
+          </div>
+        </section>
+      </section>
+
+      <footer class="footerbar">
+        <div class="footer-meta">
+          <span>报告版本　v1.0（2026-04-16 14:32）</span>
+          <span>创建人：AI Agent</span>
+          <span class="ai-tag">AI</span>
+        </div>
+        <div class="footer-actions">
+          <button id="saveDraftBtn" class="outline-btn">保存草稿</button>
+          <button id="newVersionBtn" class="outline-btn">生成新版本</button>
+          <button id="exportBottom" class="primary-btn wide">⇩ 导出报告 ▾</button>
+        </div>
+      </footer>
+    </main>
+
+    <div id="datePopover" class="popover is-hidden">
+      <div class="popover-title">诊断时间范围</div>
+      <label>开始日期<input id="startDate" type="date" value="2026-02-01" /></label>
+      <label>结束日期<input id="endDate" type="date" value="2026-04-30" /></label>
+      <button id="applyDateBtn" class="primary-btn">应用范围</button>
+    </div>
+
+    <div id="moreMenu" class="menu is-hidden">
+      <button data-menu="刷新数据源">刷新数据源</button>
+      <button data-menu="复制报告链接">复制报告链接</button>
+      <button data-menu="查看运行上下文">查看运行上下文</button>
+    </div>
+
+    <div id="drawerMask" class="drawer-mask is-hidden"></div>
+    <aside id="drawer" class="drawer is-hidden">
+      <div class="drawer-head">
+        <div>
+          <div id="drawerTitle" class="drawer-title">详情</div>
+          <div id="drawerSubtitle" class="drawer-subtitle">当前 SKU 诊断上下文</div>
+        </div>
+        <button id="drawerClose" class="icon-btn">×</button>
+      </div>
+      <div id="drawerBody" class="drawer-body"></div>
+    </aside>
+
+    <script>
+      window.__SELLPILOT_INITIAL_DATA__ = __SELLPILOT_INITIAL_JSON__;
+    </script>
+    <script src="/static/app.js"></script>
+  </body>
+</html>

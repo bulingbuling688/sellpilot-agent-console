@@ -1,0 +1,21 @@
+sku_id,main_issue,issue_key,expected_evidence,expected_action
+SKU001,点击率下降,ctr_drop,Main image looks plain compared with other brands.,优化标题和主图，突出核心卖点
+SKU002,转化率下降,conversion_drop,The description misses warranty and material details.,补充信任背书并调整价格策略
+SKU003,退货率偏高,refund_high,Size runs smaller than expected.,优化尺码/规格说明并降低预期偏差
+SKU004,差评集中,review_quality,The material feels cheaper than the listing says.,反馈产品质量与包装问题，补充售后说明
+SKU005,广告消耗异常,ad_waste,The product did not match the keyword I clicked.,暂停高消耗低转化关键词并调整投放词
+SKU006,竞品压制,competitor_gap,This brand does not highlight the key feature in the title.,对齐竞品高频卖点并补齐关键词覆盖
+SKU007,点击率下降,ctr_drop,Main image looks plain compared with other brands.,优化标题和主图，突出核心卖点
+SKU008,转化率下降,conversion_drop,The description misses warranty and material details.,补充信任背书并调整价格策略
+SKU009,退货率偏高,refund_high,I returned it because the fit was not as described.,优化尺码/规格说明并降低预期偏差
+SKU010,差评集中,review_quality,The material feels cheaper than the listing says.,反馈产品质量与包装问题，补充售后说明
+SKU011,广告消耗异常,ad_waste,"Ad brought me here, but the item is not what I wanted.",暂停高消耗低转化关键词并调整投放词
+SKU012,竞品压制,competitor_gap,Other listing explains use cases better.,对齐竞品高频卖点并补齐关键词覆盖
+SKU013,点击率下降,ctr_drop,"The product is fine, but the pictures did not show the real size clearly.",优化标题和主图，突出核心卖点
+SKU014,转化率下降,conversion_drop,The description misses warranty and material details.,补充信任背书并调整价格策略
+SKU015,退货率偏高,refund_high,I returned it because the fit was not as described.,优化尺码/规格说明并降低预期偏差
+SKU016,差评集中,review_quality,Packaging arrived damaged and the item had scratches.,反馈产品质量与包装问题，补充售后说明
+SKU017,广告消耗异常,ad_waste,The product did not match the keyword I clicked.,暂停高消耗低转化关键词并调整投放词
+SKU018,竞品压制,competitor_gap,This brand does not highlight the key feature in the title.,对齐竞品高频卖点并补齐关键词覆盖
+SKU019,点击率下降,ctr_drop,Main image looks plain compared with other brands.,优化标题和主图，突出核心卖点
+SKU020,转化率下降,conversion_drop,I hesitated because there were not enough trust details.,补充信任背书并调整价格策略

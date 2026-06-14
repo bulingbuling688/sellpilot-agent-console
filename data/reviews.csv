@@ -1,0 +1,801 @@
+review_id,sku_id,rating,review_text,review_date,label
+SKU001-R001,SKU001,2,I almost skipped this item because the title was confusing.,2026-01-07,ctr_drop
+SKU001-R002,SKU001,1,I almost skipped this item because the title was confusing.,2026-01-13,ctr_drop
+SKU001-R003,SKU001,2,"The product is fine, but the pictures did not show the real size clearly.",2026-02-20,ctr_drop
+SKU001-R004,SKU001,1,I almost skipped this item because the title was confusing.,2026-03-15,ctr_drop
+SKU001-R005,SKU001,1,Main image looks plain compared with other brands.,2026-02-03,ctr_drop
+SKU001-R006,SKU001,2,Main image looks plain compared with other brands.,2026-03-20,ctr_drop
+SKU001-R007,SKU001,4,I almost skipped this item because the title was confusing.,2026-03-03,ctr_drop
+SKU001-R008,SKU001,4,"The product is fine, but the pictures did not show the real size clearly.",2026-02-03,ctr_drop
+SKU001-R009,SKU001,4,"The product is fine, but the pictures did not show the real size clearly.",2026-02-09,ctr_drop
+SKU001-R010,SKU001,5,I almost skipped this item because the title was confusing.,2026-01-12,ctr_drop
+SKU001-R011,SKU001,4,I almost skipped this item because the title was confusing.,2026-03-09,ctr_drop
+SKU001-R012,SKU001,4,Main image looks plain compared with other brands.,2026-03-21,ctr_drop
+SKU001-R013,SKU001,4,"The product is fine, but the pictures did not show the real size clearly.",2026-01-15,ctr_drop
+SKU001-R014,SKU001,5,I almost skipped this item because the title was confusing.,2026-03-23,ctr_drop
+SKU001-R015,SKU001,4,Main image looks plain compared with other brands.,2026-03-11,ctr_drop
+SKU001-R016,SKU001,4,"The product is fine, but the pictures did not show the real size clearly.",2026-01-26,ctr_drop
+SKU001-R017,SKU001,5,I almost skipped this item because the title was confusing.,2026-02-03,ctr_drop
+SKU001-R018,SKU001,5,"The product is fine, but the pictures did not show the real size clearly.",2026-01-21,ctr_drop
+SKU001-R019,SKU001,5,I almost skipped this item because the title was confusing.,2026-03-15,ctr_drop
+SKU001-R020,SKU001,5,"The product is fine, but the pictures did not show the real size clearly.",2026-01-08,ctr_drop
+SKU001-R021,SKU001,5,Main image looks plain compared with other brands.,2026-03-19,ctr_drop
+SKU001-R022,SKU001,5,I almost skipped this item because the title was confusing.,2026-02-08,ctr_drop
+SKU001-R023,SKU001,5,"The product is fine, but the pictures did not show the real size clearly.",2026-01-25,ctr_drop
+SKU001-R024,SKU001,4,"The product is fine, but the pictures did not show the real size clearly.",2026-01-21,ctr_drop
+SKU001-R025,SKU001,5,"The product is fine, but the pictures did not show the real size clearly.",2026-03-03,ctr_drop
+SKU001-R026,SKU001,5,I almost skipped this item because the title was confusing.,2026-03-15,ctr_drop
+SKU001-R027,SKU001,5,Main image looks plain compared with other brands.,2026-03-28,ctr_drop
+SKU001-R028,SKU001,4,"The product is fine, but the pictures did not show the real size clearly.",2026-03-18,ctr_drop
+SKU001-R029,SKU001,5,I almost skipped this item because the title was confusing.,2026-01-10,ctr_drop
+SKU001-R030,SKU001,4,I almost skipped this item because the title was confusing.,2026-02-01,ctr_drop
+SKU001-R031,SKU001,5,Main image looks plain compared with other brands.,2026-03-25,ctr_drop
+SKU001-R032,SKU001,4,"The product is fine, but the pictures did not show the real size clearly.",2026-03-10,ctr_drop
+SKU001-R033,SKU001,4,Main image looks plain compared with other brands.,2026-01-12,ctr_drop
+SKU001-R034,SKU001,4,"The product is fine, but the pictures did not show the real size clearly.",2026-03-11,ctr_drop
+SKU001-R035,SKU001,4,I almost skipped this item because the title was confusing.,2026-01-12,ctr_drop
+SKU001-R036,SKU001,4,I almost skipped this item because the title was confusing.,2026-01-08,ctr_drop
+SKU001-R037,SKU001,4,Main image looks plain compared with other brands.,2026-01-24,ctr_drop
+SKU001-R038,SKU001,4,I almost skipped this item because the title was confusing.,2026-03-25,ctr_drop
+SKU001-R039,SKU001,4,"The product is fine, but the pictures did not show the real size clearly.",2026-03-16,ctr_drop
+SKU001-R040,SKU001,4,Main image looks plain compared with other brands.,2026-02-17,ctr_drop
+SKU002-R001,SKU002,1,The description misses warranty and material details.,2026-03-03,conversion_drop
+SKU002-R002,SKU002,3,I hesitated because there were not enough trust details.,2026-03-19,conversion_drop
+SKU002-R003,SKU002,2,The description misses warranty and material details.,2026-02-07,conversion_drop
+SKU002-R004,SKU002,3,The description misses warranty and material details.,2026-02-08,conversion_drop
+SKU002-R005,SKU002,2,I hesitated because there were not enough trust details.,2026-01-22,conversion_drop
+SKU002-R006,SKU002,2,The description misses warranty and material details.,2026-02-11,conversion_drop
+SKU002-R007,SKU002,4,Price feels a bit high for what is included.,2026-02-20,conversion_drop
+SKU002-R008,SKU002,4,The description misses warranty and material details.,2026-01-18,conversion_drop
+SKU002-R009,SKU002,5,Price feels a bit high for what is included.,2026-01-12,conversion_drop
+SKU002-R010,SKU002,4,Price feels a bit high for what is included.,2026-02-10,conversion_drop
+SKU002-R011,SKU002,5,Price feels a bit high for what is included.,2026-03-23,conversion_drop
+SKU002-R012,SKU002,4,I hesitated because there were not enough trust details.,2026-03-27,conversion_drop
+SKU002-R013,SKU002,5,The description misses warranty and material details.,2026-03-04,conversion_drop
+SKU002-R014,SKU002,5,Price feels a bit high for what is included.,2026-01-04,conversion_drop
+SKU002-R015,SKU002,4,The description misses warranty and material details.,2026-02-10,conversion_drop
+SKU002-R016,SKU002,4,The description misses warranty and material details.,2026-03-11,conversion_drop
+SKU002-R017,SKU002,5,Price feels a bit high for what is included.,2026-03-16,conversion_drop
+SKU002-R018,SKU002,4,I hesitated because there were not enough trust details.,2026-01-21,conversion_drop
+SKU002-R019,SKU002,5,I hesitated because there were not enough trust details.,2026-01-01,conversion_drop
+SKU002-R020,SKU002,4,I hesitated because there were not enough trust details.,2026-03-09,conversion_drop
+SKU002-R021,SKU002,5,Price feels a bit high for what is included.,2026-03-23,conversion_drop
+SKU002-R022,SKU002,4,I hesitated because there were not enough trust details.,2026-01-03,conversion_drop
+SKU002-R023,SKU002,4,The description misses warranty and material details.,2026-03-02,conversion_drop
+SKU002-R024,SKU002,4,I hesitated because there were not enough trust details.,2026-02-05,conversion_drop
+SKU002-R025,SKU002,5,Price feels a bit high for what is included.,2026-02-26,conversion_drop
+SKU002-R026,SKU002,5,Price feels a bit high for what is included.,2026-01-22,conversion_drop
+SKU002-R027,SKU002,4,Price feels a bit high for what is included.,2026-02-25,conversion_drop
+SKU002-R028,SKU002,5,The description misses warranty and material details.,2026-03-24,conversion_drop
+SKU002-R029,SKU002,4,Price feels a bit high for what is included.,2026-01-26,conversion_drop
+SKU002-R030,SKU002,5,Price feels a bit high for what is included.,2026-01-06,conversion_drop
+SKU002-R031,SKU002,5,The description misses warranty and material details.,2026-02-26,conversion_drop
+SKU002-R032,SKU002,4,The description misses warranty and material details.,2026-02-06,conversion_drop
+SKU002-R033,SKU002,4,The description misses warranty and material details.,2026-02-28,conversion_drop
+SKU002-R034,SKU002,5,Price feels a bit high for what is included.,2026-01-07,conversion_drop
+SKU002-R035,SKU002,5,I hesitated because there were not enough trust details.,2026-02-27,conversion_drop
+SKU002-R036,SKU002,4,Price feels a bit high for what is included.,2026-01-22,conversion_drop
+SKU002-R037,SKU002,5,Price feels a bit high for what is included.,2026-02-09,conversion_drop
+SKU002-R038,SKU002,5,Price feels a bit high for what is included.,2026-02-21,conversion_drop
+SKU002-R039,SKU002,5,The description misses warranty and material details.,2026-03-27,conversion_drop
+SKU002-R040,SKU002,5,The description misses warranty and material details.,2026-01-04,conversion_drop
+SKU003-R001,SKU003,2,Size runs smaller than expected.,2026-02-03,refund_high
+SKU003-R002,SKU003,2,The dimensions on the page were not clear.,2026-01-09,refund_high
+SKU003-R003,SKU003,2,I returned it because the fit was not as described.,2026-03-03,refund_high
+SKU003-R004,SKU003,1,Size runs smaller than expected.,2026-01-13,refund_high
+SKU003-R005,SKU003,1,The dimensions on the page were not clear.,2026-03-07,refund_high
+SKU003-R006,SKU003,2,Size runs smaller than expected.,2026-02-11,refund_high
+SKU003-R007,SKU003,2,The dimensions on the page were not clear.,2026-02-02,refund_high
+SKU003-R008,SKU003,2,Size runs smaller than expected.,2026-02-25,refund_high
+SKU003-R009,SKU003,3,The dimensions on the page were not clear.,2026-01-28,refund_high
+SKU003-R010,SKU003,2,The dimensions on the page were not clear.,2026-02-01,refund_high
+SKU003-R011,SKU003,2,I returned it because the fit was not as described.,2026-02-28,refund_high
+SKU003-R012,SKU003,3,I returned it because the fit was not as described.,2026-03-24,refund_high
+SKU003-R013,SKU003,3,The dimensions on the page were not clear.,2026-01-16,refund_high
+SKU003-R014,SKU003,2,Size runs smaller than expected.,2026-02-16,refund_high
+SKU003-R015,SKU003,2,Size runs smaller than expected.,2026-02-22,refund_high
+SKU003-R016,SKU003,2,The dimensions on the page were not clear.,2026-03-06,refund_high
+SKU003-R017,SKU003,4,I returned it because the fit was not as described.,2026-03-18,refund_high
+SKU003-R018,SKU003,5,Size runs smaller than expected.,2026-03-19,refund_high
+SKU003-R019,SKU003,4,The dimensions on the page were not clear.,2026-01-21,refund_high
+SKU003-R020,SKU003,4,I returned it because the fit was not as described.,2026-02-06,refund_high
+SKU003-R021,SKU003,5,Size runs smaller than expected.,2026-02-11,refund_high
+SKU003-R022,SKU003,5,Size runs smaller than expected.,2026-02-11,refund_high
+SKU003-R023,SKU003,5,I returned it because the fit was not as described.,2026-02-09,refund_high
+SKU003-R024,SKU003,5,Size runs smaller than expected.,2026-01-24,refund_high
+SKU003-R025,SKU003,4,The dimensions on the page were not clear.,2026-02-08,refund_high
+SKU003-R026,SKU003,4,The dimensions on the page were not clear.,2026-03-02,refund_high
+SKU003-R027,SKU003,4,Size runs smaller than expected.,2026-01-27,refund_high
+SKU003-R028,SKU003,4,Size runs smaller than expected.,2026-01-05,refund_high
+SKU003-R029,SKU003,4,I returned it because the fit was not as described.,2026-03-07,refund_high
+SKU003-R030,SKU003,5,I returned it because the fit was not as described.,2026-02-06,refund_high
+SKU003-R031,SKU003,4,The dimensions on the page were not clear.,2026-01-10,refund_high
+SKU003-R032,SKU003,4,Size runs smaller than expected.,2026-02-19,refund_high
+SKU003-R033,SKU003,5,The dimensions on the page were not clear.,2026-02-23,refund_high
+SKU003-R034,SKU003,4,Size runs smaller than expected.,2026-03-23,refund_high
+SKU003-R035,SKU003,4,The dimensions on the page were not clear.,2026-01-23,refund_high
+SKU003-R036,SKU003,4,I returned it because the fit was not as described.,2026-03-26,refund_high
+SKU003-R037,SKU003,5,Size runs smaller than expected.,2026-03-14,refund_high
+SKU003-R038,SKU003,5,The dimensions on the page were not clear.,2026-01-17,refund_high
+SKU003-R039,SKU003,5,The dimensions on the page were not clear.,2026-01-28,refund_high
+SKU003-R040,SKU003,5,I returned it because the fit was not as described.,2026-01-14,refund_high
+SKU004-R001,SKU004,1,Quality is not stable and one piece broke after two days.,2026-01-18,review_quality
+SKU004-R002,SKU004,3,The material feels cheaper than the listing says.,2026-03-26,review_quality
+SKU004-R003,SKU004,1,Packaging arrived damaged and the item had scratches.,2026-03-13,review_quality
+SKU004-R004,SKU004,2,The material feels cheaper than the listing says.,2026-02-28,review_quality
+SKU004-R005,SKU004,2,Packaging arrived damaged and the item had scratches.,2026-02-19,review_quality
+SKU004-R006,SKU004,1,Packaging arrived damaged and the item had scratches.,2026-03-24,review_quality
+SKU004-R007,SKU004,1,Quality is not stable and one piece broke after two days.,2026-03-07,review_quality
+SKU004-R008,SKU004,3,The material feels cheaper than the listing says.,2026-01-06,review_quality
+SKU004-R009,SKU004,1,Quality is not stable and one piece broke after two days.,2026-03-03,review_quality
+SKU004-R010,SKU004,1,Quality is not stable and one piece broke after two days.,2026-02-15,review_quality
+SKU004-R011,SKU004,3,Packaging arrived damaged and the item had scratches.,2026-02-10,review_quality
+SKU004-R012,SKU004,1,Quality is not stable and one piece broke after two days.,2026-02-23,review_quality
+SKU004-R013,SKU004,3,The material feels cheaper than the listing says.,2026-02-03,review_quality
+SKU004-R014,SKU004,1,Packaging arrived damaged and the item had scratches.,2026-02-26,review_quality
+SKU004-R015,SKU004,3,Packaging arrived damaged and the item had scratches.,2026-03-26,review_quality
+SKU004-R016,SKU004,2,Quality is not stable and one piece broke after two days.,2026-01-18,review_quality
+SKU004-R017,SKU004,4,Quality is not stable and one piece broke after two days.,2026-02-27,review_quality
+SKU004-R018,SKU004,4,Quality is not stable and one piece broke after two days.,2026-01-06,review_quality
+SKU004-R019,SKU004,5,The material feels cheaper than the listing says.,2026-02-04,review_quality
+SKU004-R020,SKU004,5,The material feels cheaper than the listing says.,2026-03-13,review_quality
+SKU004-R021,SKU004,5,The material feels cheaper than the listing says.,2026-02-03,review_quality
+SKU004-R022,SKU004,4,Packaging arrived damaged and the item had scratches.,2026-02-24,review_quality
+SKU004-R023,SKU004,5,The material feels cheaper than the listing says.,2026-01-03,review_quality
+SKU004-R024,SKU004,4,Quality is not stable and one piece broke after two days.,2026-03-27,review_quality
+SKU004-R025,SKU004,4,The material feels cheaper than the listing says.,2026-01-16,review_quality
+SKU004-R026,SKU004,5,Packaging arrived damaged and the item had scratches.,2026-02-06,review_quality
+SKU004-R027,SKU004,5,Packaging arrived damaged and the item had scratches.,2026-03-27,review_quality
+SKU004-R028,SKU004,4,The material feels cheaper than the listing says.,2026-02-12,review_quality
+SKU004-R029,SKU004,5,The material feels cheaper than the listing says.,2026-02-22,review_quality
+SKU004-R030,SKU004,4,Quality is not stable and one piece broke after two days.,2026-02-14,review_quality
+SKU004-R031,SKU004,5,Packaging arrived damaged and the item had scratches.,2026-02-22,review_quality
+SKU004-R032,SKU004,4,The material feels cheaper than the listing says.,2026-02-03,review_quality
+SKU004-R033,SKU004,5,The material feels cheaper than the listing says.,2026-02-04,review_quality
+SKU004-R034,SKU004,4,The material feels cheaper than the listing says.,2026-03-28,review_quality
+SKU004-R035,SKU004,5,Packaging arrived damaged and the item had scratches.,2026-02-02,review_quality
+SKU004-R036,SKU004,5,Quality is not stable and one piece broke after two days.,2026-03-25,review_quality
+SKU004-R037,SKU004,5,The material feels cheaper than the listing says.,2026-01-07,review_quality
+SKU004-R038,SKU004,4,The material feels cheaper than the listing says.,2026-02-15,review_quality
+SKU004-R039,SKU004,5,Packaging arrived damaged and the item had scratches.,2026-01-01,review_quality
+SKU004-R040,SKU004,4,Packaging arrived damaged and the item had scratches.,2026-03-06,review_quality
+SKU005-R001,SKU005,2,The product did not match the keyword I clicked.,2026-03-01,ad_waste
+SKU005-R002,SKU005,2,The product did not match the keyword I clicked.,2026-03-18,ad_waste
+SKU005-R003,SKU005,1,I searched for a different use case and this item was not relevant.,2026-02-12,ad_waste
+SKU005-R004,SKU005,2,"Ad brought me here, but the item is not what I wanted.",2026-03-14,ad_waste
+SKU005-R005,SKU005,2,"Ad brought me here, but the item is not what I wanted.",2026-02-28,ad_waste
+SKU005-R006,SKU005,1,The product did not match the keyword I clicked.,2026-02-28,ad_waste
+SKU005-R007,SKU005,4,The product did not match the keyword I clicked.,2026-01-13,ad_waste
+SKU005-R008,SKU005,5,"Ad brought me here, but the item is not what I wanted.",2026-03-10,ad_waste
+SKU005-R009,SKU005,5,"Ad brought me here, but the item is not what I wanted.",2026-01-27,ad_waste
+SKU005-R010,SKU005,5,"Ad brought me here, but the item is not what I wanted.",2026-02-01,ad_waste
+SKU005-R011,SKU005,4,"Ad brought me here, but the item is not what I wanted.",2026-03-24,ad_waste
+SKU005-R012,SKU005,5,The product did not match the keyword I clicked.,2026-01-20,ad_waste
+SKU005-R013,SKU005,4,The product did not match the keyword I clicked.,2026-03-07,ad_waste
+SKU005-R014,SKU005,5,"Ad brought me here, but the item is not what I wanted.",2026-03-25,ad_waste
+SKU005-R015,SKU005,4,"Ad brought me here, but the item is not what I wanted.",2026-03-04,ad_waste
+SKU005-R016,SKU005,4,"Ad brought me here, but the item is not what I wanted.",2026-02-26,ad_waste
+SKU005-R017,SKU005,4,The product did not match the keyword I clicked.,2026-03-12,ad_waste
+SKU005-R018,SKU005,4,"Ad brought me here, but the item is not what I wanted.",2026-01-10,ad_waste
+SKU005-R019,SKU005,5,The product did not match the keyword I clicked.,2026-01-07,ad_waste
+SKU005-R020,SKU005,5,I searched for a different use case and this item was not relevant.,2026-03-17,ad_waste
+SKU005-R021,SKU005,4,The product did not match the keyword I clicked.,2026-02-27,ad_waste
+SKU005-R022,SKU005,5,The product did not match the keyword I clicked.,2026-03-28,ad_waste
+SKU005-R023,SKU005,4,The product did not match the keyword I clicked.,2026-02-03,ad_waste
+SKU005-R024,SKU005,4,I searched for a different use case and this item was not relevant.,2026-03-24,ad_waste
+SKU005-R025,SKU005,5,"Ad brought me here, but the item is not what I wanted.",2026-03-12,ad_waste
+SKU005-R026,SKU005,5,I searched for a different use case and this item was not relevant.,2026-01-09,ad_waste
+SKU005-R027,SKU005,4,"Ad brought me here, but the item is not what I wanted.",2026-02-12,ad_waste
+SKU005-R028,SKU005,5,"Ad brought me here, but the item is not what I wanted.",2026-03-13,ad_waste
+SKU005-R029,SKU005,5,"Ad brought me here, but the item is not what I wanted.",2026-01-22,ad_waste
+SKU005-R030,SKU005,5,I searched for a different use case and this item was not relevant.,2026-01-20,ad_waste
+SKU005-R031,SKU005,5,"Ad brought me here, but the item is not what I wanted.",2026-03-08,ad_waste
+SKU005-R032,SKU005,4,"Ad brought me here, but the item is not what I wanted.",2026-03-27,ad_waste
+SKU005-R033,SKU005,5,The product did not match the keyword I clicked.,2026-03-14,ad_waste
+SKU005-R034,SKU005,4,I searched for a different use case and this item was not relevant.,2026-01-02,ad_waste
+SKU005-R035,SKU005,5,The product did not match the keyword I clicked.,2026-01-04,ad_waste
+SKU005-R036,SKU005,4,I searched for a different use case and this item was not relevant.,2026-02-15,ad_waste
+SKU005-R037,SKU005,5,The product did not match the keyword I clicked.,2026-03-24,ad_waste
+SKU005-R038,SKU005,4,"Ad brought me here, but the item is not what I wanted.",2026-02-21,ad_waste
+SKU005-R039,SKU005,5,I searched for a different use case and this item was not relevant.,2026-03-14,ad_waste
+SKU005-R040,SKU005,4,The product did not match the keyword I clicked.,2026-03-12,ad_waste
+SKU006-R001,SKU006,1,This brand does not highlight the key feature in the title.,2026-03-18,competitor_gap
+SKU006-R002,SKU006,2,This brand does not highlight the key feature in the title.,2026-03-04,competitor_gap
+SKU006-R003,SKU006,2,Other listing explains use cases better.,2026-03-25,competitor_gap
+SKU006-R004,SKU006,3,Other listing explains use cases better.,2026-01-10,competitor_gap
+SKU006-R005,SKU006,2,This brand does not highlight the key feature in the title.,2026-02-04,competitor_gap
+SKU006-R006,SKU006,3,This brand does not highlight the key feature in the title.,2026-01-05,competitor_gap
+SKU006-R007,SKU006,5,This brand does not highlight the key feature in the title.,2026-01-28,competitor_gap
+SKU006-R008,SKU006,5,Competitor has clearer battery info and better comparison images.,2026-03-12,competitor_gap
+SKU006-R009,SKU006,5,Competitor has clearer battery info and better comparison images.,2026-03-08,competitor_gap
+SKU006-R010,SKU006,4,Other listing explains use cases better.,2026-03-22,competitor_gap
+SKU006-R011,SKU006,5,This brand does not highlight the key feature in the title.,2026-01-06,competitor_gap
+SKU006-R012,SKU006,5,Other listing explains use cases better.,2026-02-12,competitor_gap
+SKU006-R013,SKU006,4,Competitor has clearer battery info and better comparison images.,2026-01-19,competitor_gap
+SKU006-R014,SKU006,5,This brand does not highlight the key feature in the title.,2026-01-05,competitor_gap
+SKU006-R015,SKU006,4,This brand does not highlight the key feature in the title.,2026-01-24,competitor_gap
+SKU006-R016,SKU006,4,This brand does not highlight the key feature in the title.,2026-02-14,competitor_gap
+SKU006-R017,SKU006,5,Other listing explains use cases better.,2026-01-12,competitor_gap
+SKU006-R018,SKU006,5,Other listing explains use cases better.,2026-03-20,competitor_gap
+SKU006-R019,SKU006,4,Competitor has clearer battery info and better comparison images.,2026-01-06,competitor_gap
+SKU006-R020,SKU006,4,This brand does not highlight the key feature in the title.,2026-03-03,competitor_gap
+SKU006-R021,SKU006,5,Other listing explains use cases better.,2026-03-14,competitor_gap
+SKU006-R022,SKU006,5,Other listing explains use cases better.,2026-02-09,competitor_gap
+SKU006-R023,SKU006,4,Competitor has clearer battery info and better comparison images.,2026-02-14,competitor_gap
+SKU006-R024,SKU006,5,Competitor has clearer battery info and better comparison images.,2026-03-22,competitor_gap
+SKU006-R025,SKU006,5,This brand does not highlight the key feature in the title.,2026-03-22,competitor_gap
+SKU006-R026,SKU006,4,Other listing explains use cases better.,2026-01-13,competitor_gap
+SKU006-R027,SKU006,4,This brand does not highlight the key feature in the title.,2026-01-07,competitor_gap
+SKU006-R028,SKU006,4,Other listing explains use cases better.,2026-01-25,competitor_gap
+SKU006-R029,SKU006,5,Other listing explains use cases better.,2026-02-04,competitor_gap
+SKU006-R030,SKU006,5,Competitor has clearer battery info and better comparison images.,2026-03-14,competitor_gap
+SKU006-R031,SKU006,4,Competitor has clearer battery info and better comparison images.,2026-02-18,competitor_gap
+SKU006-R032,SKU006,4,This brand does not highlight the key feature in the title.,2026-03-18,competitor_gap
+SKU006-R033,SKU006,5,This brand does not highlight the key feature in the title.,2026-01-13,competitor_gap
+SKU006-R034,SKU006,4,This brand does not highlight the key feature in the title.,2026-02-01,competitor_gap
+SKU006-R035,SKU006,4,Other listing explains use cases better.,2026-02-19,competitor_gap
+SKU006-R036,SKU006,5,Other listing explains use cases better.,2026-03-21,competitor_gap
+SKU006-R037,SKU006,5,Other listing explains use cases better.,2026-01-13,competitor_gap
+SKU006-R038,SKU006,5,Competitor has clearer battery info and better comparison images.,2026-01-26,competitor_gap
+SKU006-R039,SKU006,5,This brand does not highlight the key feature in the title.,2026-03-12,competitor_gap
+SKU006-R040,SKU006,5,Competitor has clearer battery info and better comparison images.,2026-01-08,competitor_gap
+SKU007-R001,SKU007,1,"The product is fine, but the pictures did not show the real size clearly.",2026-02-25,ctr_drop
+SKU007-R002,SKU007,1,I almost skipped this item because the title was confusing.,2026-01-05,ctr_drop
+SKU007-R003,SKU007,1,"The product is fine, but the pictures did not show the real size clearly.",2026-02-28,ctr_drop
+SKU007-R004,SKU007,3,"The product is fine, but the pictures did not show the real size clearly.",2026-03-27,ctr_drop
+SKU007-R005,SKU007,3,Main image looks plain compared with other brands.,2026-01-22,ctr_drop
+SKU007-R006,SKU007,3,I almost skipped this item because the title was confusing.,2026-01-20,ctr_drop
+SKU007-R007,SKU007,4,I almost skipped this item because the title was confusing.,2026-01-06,ctr_drop
+SKU007-R008,SKU007,4,Main image looks plain compared with other brands.,2026-03-15,ctr_drop
+SKU007-R009,SKU007,5,"The product is fine, but the pictures did not show the real size clearly.",2026-02-22,ctr_drop
+SKU007-R010,SKU007,4,Main image looks plain compared with other brands.,2026-02-20,ctr_drop
+SKU007-R011,SKU007,5,I almost skipped this item because the title was confusing.,2026-01-18,ctr_drop
+SKU007-R012,SKU007,5,"The product is fine, but the pictures did not show the real size clearly.",2026-02-27,ctr_drop
+SKU007-R013,SKU007,5,"The product is fine, but the pictures did not show the real size clearly.",2026-03-19,ctr_drop
+SKU007-R014,SKU007,5,I almost skipped this item because the title was confusing.,2026-02-25,ctr_drop
+SKU007-R015,SKU007,5,I almost skipped this item because the title was confusing.,2026-01-27,ctr_drop
+SKU007-R016,SKU007,4,"The product is fine, but the pictures did not show the real size clearly.",2026-02-02,ctr_drop
+SKU007-R017,SKU007,5,Main image looks plain compared with other brands.,2026-02-18,ctr_drop
+SKU007-R018,SKU007,4,"The product is fine, but the pictures did not show the real size clearly.",2026-02-03,ctr_drop
+SKU007-R019,SKU007,5,"The product is fine, but the pictures did not show the real size clearly.",2026-02-17,ctr_drop
+SKU007-R020,SKU007,5,"The product is fine, but the pictures did not show the real size clearly.",2026-01-08,ctr_drop
+SKU007-R021,SKU007,5,I almost skipped this item because the title was confusing.,2026-01-14,ctr_drop
+SKU007-R022,SKU007,5,"The product is fine, but the pictures did not show the real size clearly.",2026-03-12,ctr_drop
+SKU007-R023,SKU007,5,"The product is fine, but the pictures did not show the real size clearly.",2026-01-12,ctr_drop
+SKU007-R024,SKU007,4,"The product is fine, but the pictures did not show the real size clearly.",2026-02-04,ctr_drop
+SKU007-R025,SKU007,5,Main image looks plain compared with other brands.,2026-01-05,ctr_drop
+SKU007-R026,SKU007,5,"The product is fine, but the pictures did not show the real size clearly.",2026-02-23,ctr_drop
+SKU007-R027,SKU007,5,"The product is fine, but the pictures did not show the real size clearly.",2026-02-20,ctr_drop
+SKU007-R028,SKU007,4,"The product is fine, but the pictures did not show the real size clearly.",2026-01-09,ctr_drop
+SKU007-R029,SKU007,4,"The product is fine, but the pictures did not show the real size clearly.",2026-03-24,ctr_drop
+SKU007-R030,SKU007,5,Main image looks plain compared with other brands.,2026-01-25,ctr_drop
+SKU007-R031,SKU007,4,I almost skipped this item because the title was confusing.,2026-02-04,ctr_drop
+SKU007-R032,SKU007,4,"The product is fine, but the pictures did not show the real size clearly.",2026-02-21,ctr_drop
+SKU007-R033,SKU007,5,Main image looks plain compared with other brands.,2026-01-04,ctr_drop
+SKU007-R034,SKU007,4,I almost skipped this item because the title was confusing.,2026-03-17,ctr_drop
+SKU007-R035,SKU007,4,Main image looks plain compared with other brands.,2026-03-05,ctr_drop
+SKU007-R036,SKU007,5,I almost skipped this item because the title was confusing.,2026-01-20,ctr_drop
+SKU007-R037,SKU007,4,I almost skipped this item because the title was confusing.,2026-03-14,ctr_drop
+SKU007-R038,SKU007,4,"The product is fine, but the pictures did not show the real size clearly.",2026-03-12,ctr_drop
+SKU007-R039,SKU007,4,"The product is fine, but the pictures did not show the real size clearly.",2026-02-28,ctr_drop
+SKU007-R040,SKU007,4,I almost skipped this item because the title was confusing.,2026-03-13,ctr_drop
+SKU008-R001,SKU008,3,Price feels a bit high for what is included.,2026-02-23,conversion_drop
+SKU008-R002,SKU008,1,I hesitated because there were not enough trust details.,2026-01-05,conversion_drop
+SKU008-R003,SKU008,2,Price feels a bit high for what is included.,2026-01-23,conversion_drop
+SKU008-R004,SKU008,1,I hesitated because there were not enough trust details.,2026-03-28,conversion_drop
+SKU008-R005,SKU008,3,I hesitated because there were not enough trust details.,2026-02-23,conversion_drop
+SKU008-R006,SKU008,3,Price feels a bit high for what is included.,2026-03-10,conversion_drop
+SKU008-R007,SKU008,4,I hesitated because there were not enough trust details.,2026-03-23,conversion_drop
+SKU008-R008,SKU008,4,The description misses warranty and material details.,2026-02-17,conversion_drop
+SKU008-R009,SKU008,4,Price feels a bit high for what is included.,2026-01-26,conversion_drop
+SKU008-R010,SKU008,4,Price feels a bit high for what is included.,2026-02-01,conversion_drop
+SKU008-R011,SKU008,5,I hesitated because there were not enough trust details.,2026-02-26,conversion_drop
+SKU008-R012,SKU008,4,The description misses warranty and material details.,2026-03-03,conversion_drop
+SKU008-R013,SKU008,5,Price feels a bit high for what is included.,2026-02-23,conversion_drop
+SKU008-R014,SKU008,5,The description misses warranty and material details.,2026-03-14,conversion_drop
+SKU008-R015,SKU008,4,I hesitated because there were not enough trust details.,2026-01-11,conversion_drop
+SKU008-R016,SKU008,4,The description misses warranty and material details.,2026-02-15,conversion_drop
+SKU008-R017,SKU008,5,The description misses warranty and material details.,2026-01-27,conversion_drop
+SKU008-R018,SKU008,4,The description misses warranty and material details.,2026-01-14,conversion_drop
+SKU008-R019,SKU008,4,The description misses warranty and material details.,2026-01-17,conversion_drop
+SKU008-R020,SKU008,5,Price feels a bit high for what is included.,2026-01-06,conversion_drop
+SKU008-R021,SKU008,4,I hesitated because there were not enough trust details.,2026-02-17,conversion_drop
+SKU008-R022,SKU008,4,I hesitated because there were not enough trust details.,2026-02-07,conversion_drop
+SKU008-R023,SKU008,5,The description misses warranty and material details.,2026-01-21,conversion_drop
+SKU008-R024,SKU008,4,I hesitated because there were not enough trust details.,2026-03-21,conversion_drop
+SKU008-R025,SKU008,4,Price feels a bit high for what is included.,2026-01-22,conversion_drop
+SKU008-R026,SKU008,5,The description misses warranty and material details.,2026-03-02,conversion_drop
+SKU008-R027,SKU008,4,Price feels a bit high for what is included.,2026-01-21,conversion_drop
+SKU008-R028,SKU008,5,The description misses warranty and material details.,2026-03-07,conversion_drop
+SKU008-R029,SKU008,5,The description misses warranty and material details.,2026-03-21,conversion_drop
+SKU008-R030,SKU008,5,Price feels a bit high for what is included.,2026-03-18,conversion_drop
+SKU008-R031,SKU008,5,I hesitated because there were not enough trust details.,2026-02-08,conversion_drop
+SKU008-R032,SKU008,5,The description misses warranty and material details.,2026-02-15,conversion_drop
+SKU008-R033,SKU008,4,Price feels a bit high for what is included.,2026-01-15,conversion_drop
+SKU008-R034,SKU008,5,I hesitated because there were not enough trust details.,2026-02-07,conversion_drop
+SKU008-R035,SKU008,4,I hesitated because there were not enough trust details.,2026-02-28,conversion_drop
+SKU008-R036,SKU008,5,The description misses warranty and material details.,2026-03-28,conversion_drop
+SKU008-R037,SKU008,5,I hesitated because there were not enough trust details.,2026-01-25,conversion_drop
+SKU008-R038,SKU008,4,I hesitated because there were not enough trust details.,2026-02-08,conversion_drop
+SKU008-R039,SKU008,4,I hesitated because there were not enough trust details.,2026-02-15,conversion_drop
+SKU008-R040,SKU008,4,Price feels a bit high for what is included.,2026-01-02,conversion_drop
+SKU009-R001,SKU009,1,The dimensions on the page were not clear.,2026-03-11,refund_high
+SKU009-R002,SKU009,2,The dimensions on the page were not clear.,2026-03-13,refund_high
+SKU009-R003,SKU009,1,I returned it because the fit was not as described.,2026-02-18,refund_high
+SKU009-R004,SKU009,3,I returned it because the fit was not as described.,2026-02-22,refund_high
+SKU009-R005,SKU009,3,The dimensions on the page were not clear.,2026-03-26,refund_high
+SKU009-R006,SKU009,2,The dimensions on the page were not clear.,2026-03-16,refund_high
+SKU009-R007,SKU009,1,Size runs smaller than expected.,2026-02-18,refund_high
+SKU009-R008,SKU009,1,I returned it because the fit was not as described.,2026-02-25,refund_high
+SKU009-R009,SKU009,3,I returned it because the fit was not as described.,2026-01-23,refund_high
+SKU009-R010,SKU009,2,The dimensions on the page were not clear.,2026-02-16,refund_high
+SKU009-R011,SKU009,3,I returned it because the fit was not as described.,2026-03-09,refund_high
+SKU009-R012,SKU009,1,I returned it because the fit was not as described.,2026-03-22,refund_high
+SKU009-R013,SKU009,2,The dimensions on the page were not clear.,2026-02-27,refund_high
+SKU009-R014,SKU009,1,I returned it because the fit was not as described.,2026-02-02,refund_high
+SKU009-R015,SKU009,3,I returned it because the fit was not as described.,2026-01-12,refund_high
+SKU009-R016,SKU009,3,I returned it because the fit was not as described.,2026-02-24,refund_high
+SKU009-R017,SKU009,4,I returned it because the fit was not as described.,2026-01-27,refund_high
+SKU009-R018,SKU009,5,The dimensions on the page were not clear.,2026-03-23,refund_high
+SKU009-R019,SKU009,4,I returned it because the fit was not as described.,2026-01-20,refund_high
+SKU009-R020,SKU009,4,The dimensions on the page were not clear.,2026-01-02,refund_high
+SKU009-R021,SKU009,4,The dimensions on the page were not clear.,2026-03-08,refund_high
+SKU009-R022,SKU009,4,Size runs smaller than expected.,2026-02-11,refund_high
+SKU009-R023,SKU009,5,The dimensions on the page were not clear.,2026-01-22,refund_high
+SKU009-R024,SKU009,4,Size runs smaller than expected.,2026-03-06,refund_high
+SKU009-R025,SKU009,5,I returned it because the fit was not as described.,2026-02-21,refund_high
+SKU009-R026,SKU009,5,Size runs smaller than expected.,2026-02-10,refund_high
+SKU009-R027,SKU009,4,The dimensions on the page were not clear.,2026-01-21,refund_high
+SKU009-R028,SKU009,4,The dimensions on the page were not clear.,2026-03-24,refund_high
+SKU009-R029,SKU009,4,The dimensions on the page were not clear.,2026-01-14,refund_high
+SKU009-R030,SKU009,4,Size runs smaller than expected.,2026-02-26,refund_high
+SKU009-R031,SKU009,4,I returned it because the fit was not as described.,2026-03-28,refund_high
+SKU009-R032,SKU009,4,I returned it because the fit was not as described.,2026-01-10,refund_high
+SKU009-R033,SKU009,4,The dimensions on the page were not clear.,2026-02-10,refund_high
+SKU009-R034,SKU009,5,I returned it because the fit was not as described.,2026-01-28,refund_high
+SKU009-R035,SKU009,5,The dimensions on the page were not clear.,2026-02-07,refund_high
+SKU009-R036,SKU009,5,Size runs smaller than expected.,2026-01-24,refund_high
+SKU009-R037,SKU009,5,I returned it because the fit was not as described.,2026-03-06,refund_high
+SKU009-R038,SKU009,5,Size runs smaller than expected.,2026-02-19,refund_high
+SKU009-R039,SKU009,4,The dimensions on the page were not clear.,2026-01-20,refund_high
+SKU009-R040,SKU009,5,The dimensions on the page were not clear.,2026-02-17,refund_high
+SKU010-R001,SKU010,2,Quality is not stable and one piece broke after two days.,2026-01-24,review_quality
+SKU010-R002,SKU010,1,Quality is not stable and one piece broke after two days.,2026-03-14,review_quality
+SKU010-R003,SKU010,1,Packaging arrived damaged and the item had scratches.,2026-01-07,review_quality
+SKU010-R004,SKU010,1,Quality is not stable and one piece broke after two days.,2026-03-02,review_quality
+SKU010-R005,SKU010,3,The material feels cheaper than the listing says.,2026-03-23,review_quality
+SKU010-R006,SKU010,1,Quality is not stable and one piece broke after two days.,2026-03-02,review_quality
+SKU010-R007,SKU010,2,The material feels cheaper than the listing says.,2026-01-18,review_quality
+SKU010-R008,SKU010,1,Quality is not stable and one piece broke after two days.,2026-01-17,review_quality
+SKU010-R009,SKU010,1,The material feels cheaper than the listing says.,2026-03-19,review_quality
+SKU010-R010,SKU010,3,The material feels cheaper than the listing says.,2026-03-25,review_quality
+SKU010-R011,SKU010,2,Packaging arrived damaged and the item had scratches.,2026-01-10,review_quality
+SKU010-R012,SKU010,3,Quality is not stable and one piece broke after two days.,2026-03-08,review_quality
+SKU010-R013,SKU010,2,The material feels cheaper than the listing says.,2026-02-02,review_quality
+SKU010-R014,SKU010,3,Packaging arrived damaged and the item had scratches.,2026-03-06,review_quality
+SKU010-R015,SKU010,3,Packaging arrived damaged and the item had scratches.,2026-02-18,review_quality
+SKU010-R016,SKU010,1,The material feels cheaper than the listing says.,2026-02-21,review_quality
+SKU010-R017,SKU010,5,Packaging arrived damaged and the item had scratches.,2026-03-11,review_quality
+SKU010-R018,SKU010,5,Packaging arrived damaged and the item had scratches.,2026-02-05,review_quality
+SKU010-R019,SKU010,5,The material feels cheaper than the listing says.,2026-01-25,review_quality
+SKU010-R020,SKU010,5,Packaging arrived damaged and the item had scratches.,2026-01-28,review_quality
+SKU010-R021,SKU010,5,Quality is not stable and one piece broke after two days.,2026-03-05,review_quality
+SKU010-R022,SKU010,4,The material feels cheaper than the listing says.,2026-03-14,review_quality
+SKU010-R023,SKU010,4,The material feels cheaper than the listing says.,2026-02-08,review_quality
+SKU010-R024,SKU010,4,The material feels cheaper than the listing says.,2026-02-21,review_quality
+SKU010-R025,SKU010,5,Quality is not stable and one piece broke after two days.,2026-02-03,review_quality
+SKU010-R026,SKU010,4,Packaging arrived damaged and the item had scratches.,2026-01-09,review_quality
+SKU010-R027,SKU010,4,The material feels cheaper than the listing says.,2026-01-07,review_quality
+SKU010-R028,SKU010,4,Packaging arrived damaged and the item had scratches.,2026-02-07,review_quality
+SKU010-R029,SKU010,5,The material feels cheaper than the listing says.,2026-01-07,review_quality
+SKU010-R030,SKU010,4,Quality is not stable and one piece broke after two days.,2026-03-25,review_quality
+SKU010-R031,SKU010,4,The material feels cheaper than the listing says.,2026-03-20,review_quality
+SKU010-R032,SKU010,4,Packaging arrived damaged and the item had scratches.,2026-02-08,review_quality
+SKU010-R033,SKU010,5,Packaging arrived damaged and the item had scratches.,2026-02-13,review_quality
+SKU010-R034,SKU010,5,The material feels cheaper than the listing says.,2026-02-09,review_quality
+SKU010-R035,SKU010,5,The material feels cheaper than the listing says.,2026-02-04,review_quality
+SKU010-R036,SKU010,5,Packaging arrived damaged and the item had scratches.,2026-02-07,review_quality
+SKU010-R037,SKU010,5,The material feels cheaper than the listing says.,2026-02-02,review_quality
+SKU010-R038,SKU010,4,Packaging arrived damaged and the item had scratches.,2026-03-05,review_quality
+SKU010-R039,SKU010,5,Quality is not stable and one piece broke after two days.,2026-03-19,review_quality
+SKU010-R040,SKU010,5,Packaging arrived damaged and the item had scratches.,2026-02-05,review_quality
+SKU011-R001,SKU011,1,The product did not match the keyword I clicked.,2026-01-11,ad_waste
+SKU011-R002,SKU011,3,"Ad brought me here, but the item is not what I wanted.",2026-03-13,ad_waste
+SKU011-R003,SKU011,1,The product did not match the keyword I clicked.,2026-03-09,ad_waste
+SKU011-R004,SKU011,2,The product did not match the keyword I clicked.,2026-01-12,ad_waste
+SKU011-R005,SKU011,2,"Ad brought me here, but the item is not what I wanted.",2026-02-06,ad_waste
+SKU011-R006,SKU011,3,"Ad brought me here, but the item is not what I wanted.",2026-03-13,ad_waste
+SKU011-R007,SKU011,5,I searched for a different use case and this item was not relevant.,2026-01-23,ad_waste
+SKU011-R008,SKU011,4,I searched for a different use case and this item was not relevant.,2026-02-05,ad_waste
+SKU011-R009,SKU011,4,The product did not match the keyword I clicked.,2026-03-13,ad_waste
+SKU011-R010,SKU011,5,The product did not match the keyword I clicked.,2026-01-03,ad_waste
+SKU011-R011,SKU011,5,I searched for a different use case and this item was not relevant.,2026-02-12,ad_waste
+SKU011-R012,SKU011,4,The product did not match the keyword I clicked.,2026-01-03,ad_waste
+SKU011-R013,SKU011,5,I searched for a different use case and this item was not relevant.,2026-02-18,ad_waste
+SKU011-R014,SKU011,5,"Ad brought me here, but the item is not what I wanted.",2026-01-01,ad_waste
+SKU011-R015,SKU011,5,I searched for a different use case and this item was not relevant.,2026-03-03,ad_waste
+SKU011-R016,SKU011,5,"Ad brought me here, but the item is not what I wanted.",2026-02-01,ad_waste
+SKU011-R017,SKU011,5,The product did not match the keyword I clicked.,2026-02-25,ad_waste
+SKU011-R018,SKU011,4,I searched for a different use case and this item was not relevant.,2026-03-17,ad_waste
+SKU011-R019,SKU011,5,I searched for a different use case and this item was not relevant.,2026-01-05,ad_waste
+SKU011-R020,SKU011,5,The product did not match the keyword I clicked.,2026-02-16,ad_waste
+SKU011-R021,SKU011,4,I searched for a different use case and this item was not relevant.,2026-01-14,ad_waste
+SKU011-R022,SKU011,5,The product did not match the keyword I clicked.,2026-02-16,ad_waste
+SKU011-R023,SKU011,5,I searched for a different use case and this item was not relevant.,2026-02-08,ad_waste
+SKU011-R024,SKU011,5,"Ad brought me here, but the item is not what I wanted.",2026-03-20,ad_waste
+SKU011-R025,SKU011,5,I searched for a different use case and this item was not relevant.,2026-01-05,ad_waste
+SKU011-R026,SKU011,4,The product did not match the keyword I clicked.,2026-02-11,ad_waste
+SKU011-R027,SKU011,5,"Ad brought me here, but the item is not what I wanted.",2026-02-15,ad_waste
+SKU011-R028,SKU011,5,The product did not match the keyword I clicked.,2026-03-20,ad_waste
+SKU011-R029,SKU011,5,I searched for a different use case and this item was not relevant.,2026-02-20,ad_waste
+SKU011-R030,SKU011,4,"Ad brought me here, but the item is not what I wanted.",2026-02-11,ad_waste
+SKU011-R031,SKU011,5,I searched for a different use case and this item was not relevant.,2026-02-10,ad_waste
+SKU011-R032,SKU011,5,"Ad brought me here, but the item is not what I wanted.",2026-03-26,ad_waste
+SKU011-R033,SKU011,5,I searched for a different use case and this item was not relevant.,2026-02-09,ad_waste
+SKU011-R034,SKU011,5,The product did not match the keyword I clicked.,2026-01-19,ad_waste
+SKU011-R035,SKU011,4,I searched for a different use case and this item was not relevant.,2026-03-25,ad_waste
+SKU011-R036,SKU011,4,"Ad brought me here, but the item is not what I wanted.",2026-03-15,ad_waste
+SKU011-R037,SKU011,4,"Ad brought me here, but the item is not what I wanted.",2026-02-26,ad_waste
+SKU011-R038,SKU011,4,The product did not match the keyword I clicked.,2026-02-22,ad_waste
+SKU011-R039,SKU011,4,The product did not match the keyword I clicked.,2026-03-10,ad_waste
+SKU011-R040,SKU011,5,I searched for a different use case and this item was not relevant.,2026-03-05,ad_waste
+SKU012-R001,SKU012,3,Competitor has clearer battery info and better comparison images.,2026-02-14,competitor_gap
+SKU012-R002,SKU012,1,This brand does not highlight the key feature in the title.,2026-03-13,competitor_gap
+SKU012-R003,SKU012,1,Other listing explains use cases better.,2026-02-21,competitor_gap
+SKU012-R004,SKU012,3,This brand does not highlight the key feature in the title.,2026-03-06,competitor_gap
+SKU012-R005,SKU012,1,This brand does not highlight the key feature in the title.,2026-02-10,competitor_gap
+SKU012-R006,SKU012,1,Competitor has clearer battery info and better comparison images.,2026-02-27,competitor_gap
+SKU012-R007,SKU012,4,Other listing explains use cases better.,2026-02-01,competitor_gap
+SKU012-R008,SKU012,4,Other listing explains use cases better.,2026-01-27,competitor_gap
+SKU012-R009,SKU012,5,Other listing explains use cases better.,2026-02-22,competitor_gap
+SKU012-R010,SKU012,5,Other listing explains use cases better.,2026-03-27,competitor_gap
+SKU012-R011,SKU012,5,Other listing explains use cases better.,2026-01-03,competitor_gap
+SKU012-R012,SKU012,4,This brand does not highlight the key feature in the title.,2026-01-10,competitor_gap
+SKU012-R013,SKU012,5,Competitor has clearer battery info and better comparison images.,2026-01-18,competitor_gap
+SKU012-R014,SKU012,4,Other listing explains use cases better.,2026-02-19,competitor_gap
+SKU012-R015,SKU012,5,This brand does not highlight the key feature in the title.,2026-03-17,competitor_gap
+SKU012-R016,SKU012,4,Competitor has clearer battery info and better comparison images.,2026-02-25,competitor_gap
+SKU012-R017,SKU012,5,This brand does not highlight the key feature in the title.,2026-03-27,competitor_gap
+SKU012-R018,SKU012,5,Competitor has clearer battery info and better comparison images.,2026-03-07,competitor_gap
+SKU012-R019,SKU012,4,Other listing explains use cases better.,2026-03-27,competitor_gap
+SKU012-R020,SKU012,4,This brand does not highlight the key feature in the title.,2026-02-28,competitor_gap
+SKU012-R021,SKU012,5,Competitor has clearer battery info and better comparison images.,2026-02-12,competitor_gap
+SKU012-R022,SKU012,5,Competitor has clearer battery info and better comparison images.,2026-01-25,competitor_gap
+SKU012-R023,SKU012,4,Competitor has clearer battery info and better comparison images.,2026-03-19,competitor_gap
+SKU012-R024,SKU012,5,This brand does not highlight the key feature in the title.,2026-03-20,competitor_gap
+SKU012-R025,SKU012,5,This brand does not highlight the key feature in the title.,2026-01-20,competitor_gap
+SKU012-R026,SKU012,4,Competitor has clearer battery info and better comparison images.,2026-01-26,competitor_gap
+SKU012-R027,SKU012,5,Competitor has clearer battery info and better comparison images.,2026-03-09,competitor_gap
+SKU012-R028,SKU012,4,This brand does not highlight the key feature in the title.,2026-02-23,competitor_gap
+SKU012-R029,SKU012,5,Other listing explains use cases better.,2026-03-09,competitor_gap
+SKU012-R030,SKU012,4,This brand does not highlight the key feature in the title.,2026-01-25,competitor_gap
+SKU012-R031,SKU012,4,Other listing explains use cases better.,2026-02-28,competitor_gap
+SKU012-R032,SKU012,4,This brand does not highlight the key feature in the title.,2026-03-28,competitor_gap
+SKU012-R033,SKU012,4,Competitor has clearer battery info and better comparison images.,2026-01-23,competitor_gap
+SKU012-R034,SKU012,4,Other listing explains use cases better.,2026-03-13,competitor_gap
+SKU012-R035,SKU012,4,Other listing explains use cases better.,2026-03-21,competitor_gap
+SKU012-R036,SKU012,5,Other listing explains use cases better.,2026-02-15,competitor_gap
+SKU012-R037,SKU012,4,Competitor has clearer battery info and better comparison images.,2026-02-17,competitor_gap
+SKU012-R038,SKU012,5,This brand does not highlight the key feature in the title.,2026-03-12,competitor_gap
+SKU012-R039,SKU012,5,Other listing explains use cases better.,2026-02-19,competitor_gap
+SKU012-R040,SKU012,4,Competitor has clearer battery info and better comparison images.,2026-03-15,competitor_gap
+SKU013-R001,SKU013,3,Main image looks plain compared with other brands.,2026-01-24,ctr_drop
+SKU013-R002,SKU013,2,I almost skipped this item because the title was confusing.,2026-03-02,ctr_drop
+SKU013-R003,SKU013,2,"The product is fine, but the pictures did not show the real size clearly.",2026-02-04,ctr_drop
+SKU013-R004,SKU013,2,"The product is fine, but the pictures did not show the real size clearly.",2026-03-20,ctr_drop
+SKU013-R005,SKU013,3,"The product is fine, but the pictures did not show the real size clearly.",2026-01-12,ctr_drop
+SKU013-R006,SKU013,1,I almost skipped this item because the title was confusing.,2026-02-28,ctr_drop
+SKU013-R007,SKU013,5,Main image looks plain compared with other brands.,2026-02-18,ctr_drop
+SKU013-R008,SKU013,4,Main image looks plain compared with other brands.,2026-02-25,ctr_drop
+SKU013-R009,SKU013,4,"The product is fine, but the pictures did not show the real size clearly.",2026-03-03,ctr_drop
+SKU013-R010,SKU013,5,"The product is fine, but the pictures did not show the real size clearly.",2026-01-02,ctr_drop
+SKU013-R011,SKU013,5,"The product is fine, but the pictures did not show the real size clearly.",2026-03-10,ctr_drop
+SKU013-R012,SKU013,5,Main image looks plain compared with other brands.,2026-02-23,ctr_drop
+SKU013-R013,SKU013,4,I almost skipped this item because the title was confusing.,2026-03-18,ctr_drop
+SKU013-R014,SKU013,4,Main image looks plain compared with other brands.,2026-02-03,ctr_drop
+SKU013-R015,SKU013,4,I almost skipped this item because the title was confusing.,2026-03-07,ctr_drop
+SKU013-R016,SKU013,5,"The product is fine, but the pictures did not show the real size clearly.",2026-02-19,ctr_drop
+SKU013-R017,SKU013,4,Main image looks plain compared with other brands.,2026-02-23,ctr_drop
+SKU013-R018,SKU013,4,I almost skipped this item because the title was confusing.,2026-01-08,ctr_drop
+SKU013-R019,SKU013,5,"The product is fine, but the pictures did not show the real size clearly.",2026-01-15,ctr_drop
+SKU013-R020,SKU013,4,Main image looks plain compared with other brands.,2026-02-22,ctr_drop
+SKU013-R021,SKU013,4,Main image looks plain compared with other brands.,2026-01-01,ctr_drop
+SKU013-R022,SKU013,4,Main image looks plain compared with other brands.,2026-03-01,ctr_drop
+SKU013-R023,SKU013,5,"The product is fine, but the pictures did not show the real size clearly.",2026-02-17,ctr_drop
+SKU013-R024,SKU013,5,Main image looks plain compared with other brands.,2026-01-12,ctr_drop
+SKU013-R025,SKU013,5,"The product is fine, but the pictures did not show the real size clearly.",2026-03-04,ctr_drop
+SKU013-R026,SKU013,5,"The product is fine, but the pictures did not show the real size clearly.",2026-02-09,ctr_drop
+SKU013-R027,SKU013,4,Main image looks plain compared with other brands.,2026-02-23,ctr_drop
+SKU013-R028,SKU013,4,Main image looks plain compared with other brands.,2026-02-15,ctr_drop
+SKU013-R029,SKU013,5,Main image looks plain compared with other brands.,2026-01-16,ctr_drop
+SKU013-R030,SKU013,4,Main image looks plain compared with other brands.,2026-02-06,ctr_drop
+SKU013-R031,SKU013,4,I almost skipped this item because the title was confusing.,2026-03-22,ctr_drop
+SKU013-R032,SKU013,4,Main image looks plain compared with other brands.,2026-01-24,ctr_drop
+SKU013-R033,SKU013,4,Main image looks plain compared with other brands.,2026-01-28,ctr_drop
+SKU013-R034,SKU013,4,"The product is fine, but the pictures did not show the real size clearly.",2026-01-16,ctr_drop
+SKU013-R035,SKU013,5,I almost skipped this item because the title was confusing.,2026-01-06,ctr_drop
+SKU013-R036,SKU013,5,"The product is fine, but the pictures did not show the real size clearly.",2026-01-11,ctr_drop
+SKU013-R037,SKU013,5,"The product is fine, but the pictures did not show the real size clearly.",2026-03-11,ctr_drop
+SKU013-R038,SKU013,4,I almost skipped this item because the title was confusing.,2026-03-12,ctr_drop
+SKU013-R039,SKU013,4,"The product is fine, but the pictures did not show the real size clearly.",2026-01-08,ctr_drop
+SKU013-R040,SKU013,4,Main image looks plain compared with other brands.,2026-02-03,ctr_drop
+SKU014-R001,SKU014,3,The description misses warranty and material details.,2026-01-19,conversion_drop
+SKU014-R002,SKU014,2,The description misses warranty and material details.,2026-01-01,conversion_drop
+SKU014-R003,SKU014,1,Price feels a bit high for what is included.,2026-03-15,conversion_drop
+SKU014-R004,SKU014,1,Price feels a bit high for what is included.,2026-02-04,conversion_drop
+SKU014-R005,SKU014,2,Price feels a bit high for what is included.,2026-01-06,conversion_drop
+SKU014-R006,SKU014,2,The description misses warranty and material details.,2026-03-13,conversion_drop
+SKU014-R007,SKU014,4,I hesitated because there were not enough trust details.,2026-02-22,conversion_drop
+SKU014-R008,SKU014,4,I hesitated because there were not enough trust details.,2026-02-07,conversion_drop
+SKU014-R009,SKU014,5,Price feels a bit high for what is included.,2026-02-15,conversion_drop
+SKU014-R010,SKU014,4,Price feels a bit high for what is included.,2026-03-20,conversion_drop
+SKU014-R011,SKU014,4,The description misses warranty and material details.,2026-03-10,conversion_drop
+SKU014-R012,SKU014,5,I hesitated because there were not enough trust details.,2026-03-16,conversion_drop
+SKU014-R013,SKU014,4,Price feels a bit high for what is included.,2026-02-13,conversion_drop
+SKU014-R014,SKU014,5,Price feels a bit high for what is included.,2026-01-21,conversion_drop
+SKU014-R015,SKU014,4,The description misses warranty and material details.,2026-03-26,conversion_drop
+SKU014-R016,SKU014,4,The description misses warranty and material details.,2026-02-26,conversion_drop
+SKU014-R017,SKU014,5,The description misses warranty and material details.,2026-02-18,conversion_drop
+SKU014-R018,SKU014,5,I hesitated because there were not enough trust details.,2026-03-17,conversion_drop
+SKU014-R019,SKU014,5,I hesitated because there were not enough trust details.,2026-02-06,conversion_drop
+SKU014-R020,SKU014,5,Price feels a bit high for what is included.,2026-03-08,conversion_drop
+SKU014-R021,SKU014,5,Price feels a bit high for what is included.,2026-01-26,conversion_drop
+SKU014-R022,SKU014,5,I hesitated because there were not enough trust details.,2026-03-08,conversion_drop
+SKU014-R023,SKU014,4,Price feels a bit high for what is included.,2026-01-22,conversion_drop
+SKU014-R024,SKU014,5,Price feels a bit high for what is included.,2026-03-27,conversion_drop
+SKU014-R025,SKU014,4,The description misses warranty and material details.,2026-01-19,conversion_drop
+SKU014-R026,SKU014,5,I hesitated because there were not enough trust details.,2026-01-06,conversion_drop
+SKU014-R027,SKU014,5,Price feels a bit high for what is included.,2026-03-23,conversion_drop
+SKU014-R028,SKU014,4,I hesitated because there were not enough trust details.,2026-03-23,conversion_drop
+SKU014-R029,SKU014,4,I hesitated because there were not enough trust details.,2026-03-07,conversion_drop
+SKU014-R030,SKU014,5,I hesitated because there were not enough trust details.,2026-01-16,conversion_drop
+SKU014-R031,SKU014,4,Price feels a bit high for what is included.,2026-01-08,conversion_drop
+SKU014-R032,SKU014,4,The description misses warranty and material details.,2026-01-17,conversion_drop
+SKU014-R033,SKU014,4,I hesitated because there were not enough trust details.,2026-02-20,conversion_drop
+SKU014-R034,SKU014,4,Price feels a bit high for what is included.,2026-02-23,conversion_drop
+SKU014-R035,SKU014,5,Price feels a bit high for what is included.,2026-01-01,conversion_drop
+SKU014-R036,SKU014,4,Price feels a bit high for what is included.,2026-01-28,conversion_drop
+SKU014-R037,SKU014,5,The description misses warranty and material details.,2026-01-12,conversion_drop
+SKU014-R038,SKU014,5,The description misses warranty and material details.,2026-03-04,conversion_drop
+SKU014-R039,SKU014,5,I hesitated because there were not enough trust details.,2026-02-05,conversion_drop
+SKU014-R040,SKU014,5,Price feels a bit high for what is included.,2026-03-16,conversion_drop
+SKU015-R001,SKU015,2,I returned it because the fit was not as described.,2026-02-06,refund_high
+SKU015-R002,SKU015,1,I returned it because the fit was not as described.,2026-02-15,refund_high
+SKU015-R003,SKU015,2,I returned it because the fit was not as described.,2026-01-27,refund_high
+SKU015-R004,SKU015,3,I returned it because the fit was not as described.,2026-01-05,refund_high
+SKU015-R005,SKU015,3,The dimensions on the page were not clear.,2026-01-03,refund_high
+SKU015-R006,SKU015,2,The dimensions on the page were not clear.,2026-03-14,refund_high
+SKU015-R007,SKU015,1,The dimensions on the page were not clear.,2026-03-02,refund_high
+SKU015-R008,SKU015,3,I returned it because the fit was not as described.,2026-02-18,refund_high
+SKU015-R009,SKU015,2,The dimensions on the page were not clear.,2026-03-08,refund_high
+SKU015-R010,SKU015,2,I returned it because the fit was not as described.,2026-01-13,refund_high
+SKU015-R011,SKU015,1,The dimensions on the page were not clear.,2026-03-19,refund_high
+SKU015-R012,SKU015,3,The dimensions on the page were not clear.,2026-03-20,refund_high
+SKU015-R013,SKU015,1,Size runs smaller than expected.,2026-02-06,refund_high
+SKU015-R014,SKU015,1,Size runs smaller than expected.,2026-01-05,refund_high
+SKU015-R015,SKU015,2,Size runs smaller than expected.,2026-01-22,refund_high
+SKU015-R016,SKU015,1,I returned it because the fit was not as described.,2026-03-05,refund_high
+SKU015-R017,SKU015,5,The dimensions on the page were not clear.,2026-02-24,refund_high
+SKU015-R018,SKU015,4,Size runs smaller than expected.,2026-02-18,refund_high
+SKU015-R019,SKU015,5,I returned it because the fit was not as described.,2026-02-17,refund_high
+SKU015-R020,SKU015,4,I returned it because the fit was not as described.,2026-03-20,refund_high
+SKU015-R021,SKU015,5,The dimensions on the page were not clear.,2026-01-14,refund_high
+SKU015-R022,SKU015,4,Size runs smaller than expected.,2026-03-19,refund_high
+SKU015-R023,SKU015,4,The dimensions on the page were not clear.,2026-01-19,refund_high
+SKU015-R024,SKU015,5,Size runs smaller than expected.,2026-03-12,refund_high
+SKU015-R025,SKU015,5,I returned it because the fit was not as described.,2026-02-21,refund_high
+SKU015-R026,SKU015,5,I returned it because the fit was not as described.,2026-01-06,refund_high
+SKU015-R027,SKU015,5,I returned it because the fit was not as described.,2026-01-20,refund_high
+SKU015-R028,SKU015,5,The dimensions on the page were not clear.,2026-01-13,refund_high
+SKU015-R029,SKU015,4,I returned it because the fit was not as described.,2026-01-24,refund_high
+SKU015-R030,SKU015,5,I returned it because the fit was not as described.,2026-02-01,refund_high
+SKU015-R031,SKU015,5,I returned it because the fit was not as described.,2026-02-09,refund_high
+SKU015-R032,SKU015,4,I returned it because the fit was not as described.,2026-01-05,refund_high
+SKU015-R033,SKU015,5,I returned it because the fit was not as described.,2026-02-09,refund_high
+SKU015-R034,SKU015,5,The dimensions on the page were not clear.,2026-03-21,refund_high
+SKU015-R035,SKU015,4,Size runs smaller than expected.,2026-02-07,refund_high
+SKU015-R036,SKU015,5,I returned it because the fit was not as described.,2026-03-28,refund_high
+SKU015-R037,SKU015,4,I returned it because the fit was not as described.,2026-03-26,refund_high
+SKU015-R038,SKU015,4,Size runs smaller than expected.,2026-02-23,refund_high
+SKU015-R039,SKU015,5,The dimensions on the page were not clear.,2026-01-25,refund_high
+SKU015-R040,SKU015,4,The dimensions on the page were not clear.,2026-01-07,refund_high
+SKU016-R001,SKU016,3,Quality is not stable and one piece broke after two days.,2026-02-21,review_quality
+SKU016-R002,SKU016,1,Quality is not stable and one piece broke after two days.,2026-02-08,review_quality
+SKU016-R003,SKU016,2,Packaging arrived damaged and the item had scratches.,2026-02-26,review_quality
+SKU016-R004,SKU016,2,The material feels cheaper than the listing says.,2026-02-19,review_quality
+SKU016-R005,SKU016,2,The material feels cheaper than the listing says.,2026-01-16,review_quality
+SKU016-R006,SKU016,3,Quality is not stable and one piece broke after two days.,2026-03-19,review_quality
+SKU016-R007,SKU016,1,Packaging arrived damaged and the item had scratches.,2026-02-07,review_quality
+SKU016-R008,SKU016,1,Packaging arrived damaged and the item had scratches.,2026-03-13,review_quality
+SKU016-R009,SKU016,2,Packaging arrived damaged and the item had scratches.,2026-02-02,review_quality
+SKU016-R010,SKU016,1,Quality is not stable and one piece broke after two days.,2026-01-11,review_quality
+SKU016-R011,SKU016,3,The material feels cheaper than the listing says.,2026-02-05,review_quality
+SKU016-R012,SKU016,3,The material feels cheaper than the listing says.,2026-01-25,review_quality
+SKU016-R013,SKU016,2,Quality is not stable and one piece broke after two days.,2026-02-21,review_quality
+SKU016-R014,SKU016,2,Quality is not stable and one piece broke after two days.,2026-03-02,review_quality
+SKU016-R015,SKU016,2,Quality is not stable and one piece broke after two days.,2026-02-07,review_quality
+SKU016-R016,SKU016,3,Quality is not stable and one piece broke after two days.,2026-01-16,review_quality
+SKU016-R017,SKU016,4,Quality is not stable and one piece broke after two days.,2026-03-14,review_quality
+SKU016-R018,SKU016,5,Packaging arrived damaged and the item had scratches.,2026-02-14,review_quality
+SKU016-R019,SKU016,5,The material feels cheaper than the listing says.,2026-01-02,review_quality
+SKU016-R020,SKU016,4,Packaging arrived damaged and the item had scratches.,2026-03-12,review_quality
+SKU016-R021,SKU016,5,Quality is not stable and one piece broke after two days.,2026-03-07,review_quality
+SKU016-R022,SKU016,4,Quality is not stable and one piece broke after two days.,2026-03-24,review_quality
+SKU016-R023,SKU016,4,Quality is not stable and one piece broke after two days.,2026-03-12,review_quality
+SKU016-R024,SKU016,4,The material feels cheaper than the listing says.,2026-01-13,review_quality
+SKU016-R025,SKU016,5,Packaging arrived damaged and the item had scratches.,2026-01-03,review_quality
+SKU016-R026,SKU016,5,Quality is not stable and one piece broke after two days.,2026-02-15,review_quality
+SKU016-R027,SKU016,5,Packaging arrived damaged and the item had scratches.,2026-02-22,review_quality
+SKU016-R028,SKU016,5,Quality is not stable and one piece broke after two days.,2026-02-12,review_quality
+SKU016-R029,SKU016,4,Quality is not stable and one piece broke after two days.,2026-02-01,review_quality
+SKU016-R030,SKU016,4,Quality is not stable and one piece broke after two days.,2026-03-05,review_quality
+SKU016-R031,SKU016,4,Quality is not stable and one piece broke after two days.,2026-03-17,review_quality
+SKU016-R032,SKU016,4,Quality is not stable and one piece broke after two days.,2026-02-23,review_quality
+SKU016-R033,SKU016,4,Packaging arrived damaged and the item had scratches.,2026-02-21,review_quality
+SKU016-R034,SKU016,4,The material feels cheaper than the listing says.,2026-03-02,review_quality
+SKU016-R035,SKU016,4,Packaging arrived damaged and the item had scratches.,2026-03-27,review_quality
+SKU016-R036,SKU016,4,Quality is not stable and one piece broke after two days.,2026-03-04,review_quality
+SKU016-R037,SKU016,5,The material feels cheaper than the listing says.,2026-02-04,review_quality
+SKU016-R038,SKU016,5,Packaging arrived damaged and the item had scratches.,2026-02-23,review_quality
+SKU016-R039,SKU016,4,Quality is not stable and one piece broke after two days.,2026-03-22,review_quality
+SKU016-R040,SKU016,4,Packaging arrived damaged and the item had scratches.,2026-02-14,review_quality
+SKU017-R001,SKU017,3,"Ad brought me here, but the item is not what I wanted.",2026-03-04,ad_waste
+SKU017-R002,SKU017,3,The product did not match the keyword I clicked.,2026-03-08,ad_waste
+SKU017-R003,SKU017,2,The product did not match the keyword I clicked.,2026-03-22,ad_waste
+SKU017-R004,SKU017,2,"Ad brought me here, but the item is not what I wanted.",2026-01-27,ad_waste
+SKU017-R005,SKU017,3,"Ad brought me here, but the item is not what I wanted.",2026-01-01,ad_waste
+SKU017-R006,SKU017,1,"Ad brought me here, but the item is not what I wanted.",2026-03-28,ad_waste
+SKU017-R007,SKU017,5,The product did not match the keyword I clicked.,2026-01-03,ad_waste
+SKU017-R008,SKU017,5,The product did not match the keyword I clicked.,2026-01-11,ad_waste
+SKU017-R009,SKU017,4,The product did not match the keyword I clicked.,2026-03-08,ad_waste
+SKU017-R010,SKU017,5,"Ad brought me here, but the item is not what I wanted.",2026-02-27,ad_waste
+SKU017-R011,SKU017,4,I searched for a different use case and this item was not relevant.,2026-02-15,ad_waste
+SKU017-R012,SKU017,5,"Ad brought me here, but the item is not what I wanted.",2026-01-28,ad_waste
+SKU017-R013,SKU017,5,The product did not match the keyword I clicked.,2026-02-04,ad_waste
+SKU017-R014,SKU017,4,The product did not match the keyword I clicked.,2026-01-13,ad_waste
+SKU017-R015,SKU017,4,The product did not match the keyword I clicked.,2026-03-18,ad_waste
+SKU017-R016,SKU017,4,I searched for a different use case and this item was not relevant.,2026-03-20,ad_waste
+SKU017-R017,SKU017,5,"Ad brought me here, but the item is not what I wanted.",2026-03-18,ad_waste
+SKU017-R018,SKU017,5,I searched for a different use case and this item was not relevant.,2026-02-12,ad_waste
+SKU017-R019,SKU017,4,I searched for a different use case and this item was not relevant.,2026-02-11,ad_waste
+SKU017-R020,SKU017,5,"Ad brought me here, but the item is not what I wanted.",2026-03-22,ad_waste
+SKU017-R021,SKU017,5,The product did not match the keyword I clicked.,2026-01-04,ad_waste
+SKU017-R022,SKU017,4,"Ad brought me here, but the item is not what I wanted.",2026-01-11,ad_waste
+SKU017-R023,SKU017,5,The product did not match the keyword I clicked.,2026-03-17,ad_waste
+SKU017-R024,SKU017,4,The product did not match the keyword I clicked.,2026-01-06,ad_waste
+SKU017-R025,SKU017,4,The product did not match the keyword I clicked.,2026-03-24,ad_waste
+SKU017-R026,SKU017,5,"Ad brought me here, but the item is not what I wanted.",2026-01-09,ad_waste
+SKU017-R027,SKU017,4,"Ad brought me here, but the item is not what I wanted.",2026-01-04,ad_waste
+SKU017-R028,SKU017,4,The product did not match the keyword I clicked.,2026-02-27,ad_waste
+SKU017-R029,SKU017,5,I searched for a different use case and this item was not relevant.,2026-01-25,ad_waste
+SKU017-R030,SKU017,4,The product did not match the keyword I clicked.,2026-03-27,ad_waste
+SKU017-R031,SKU017,4,"Ad brought me here, but the item is not what I wanted.",2026-02-15,ad_waste
+SKU017-R032,SKU017,4,"Ad brought me here, but the item is not what I wanted.",2026-02-01,ad_waste
+SKU017-R033,SKU017,4,"Ad brought me here, but the item is not what I wanted.",2026-03-14,ad_waste
+SKU017-R034,SKU017,5,"Ad brought me here, but the item is not what I wanted.",2026-03-25,ad_waste
+SKU017-R035,SKU017,4,I searched for a different use case and this item was not relevant.,2026-03-27,ad_waste
+SKU017-R036,SKU017,4,I searched for a different use case and this item was not relevant.,2026-02-22,ad_waste
+SKU017-R037,SKU017,5,"Ad brought me here, but the item is not what I wanted.",2026-03-13,ad_waste
+SKU017-R038,SKU017,4,The product did not match the keyword I clicked.,2026-02-13,ad_waste
+SKU017-R039,SKU017,5,The product did not match the keyword I clicked.,2026-02-26,ad_waste
+SKU017-R040,SKU017,4,I searched for a different use case and this item was not relevant.,2026-02-20,ad_waste
+SKU018-R001,SKU018,1,This brand does not highlight the key feature in the title.,2026-02-18,competitor_gap
+SKU018-R002,SKU018,2,This brand does not highlight the key feature in the title.,2026-01-12,competitor_gap
+SKU018-R003,SKU018,1,Competitor has clearer battery info and better comparison images.,2026-03-11,competitor_gap
+SKU018-R004,SKU018,2,Other listing explains use cases better.,2026-02-07,competitor_gap
+SKU018-R005,SKU018,3,This brand does not highlight the key feature in the title.,2026-02-18,competitor_gap
+SKU018-R006,SKU018,1,This brand does not highlight the key feature in the title.,2026-01-22,competitor_gap
+SKU018-R007,SKU018,5,Other listing explains use cases better.,2026-01-21,competitor_gap
+SKU018-R008,SKU018,4,This brand does not highlight the key feature in the title.,2026-01-22,competitor_gap
+SKU018-R009,SKU018,5,Other listing explains use cases better.,2026-01-13,competitor_gap
+SKU018-R010,SKU018,5,Other listing explains use cases better.,2026-01-17,competitor_gap
+SKU018-R011,SKU018,5,Other listing explains use cases better.,2026-02-02,competitor_gap
+SKU018-R012,SKU018,4,Other listing explains use cases better.,2026-02-17,competitor_gap
+SKU018-R013,SKU018,4,Competitor has clearer battery info and better comparison images.,2026-01-25,competitor_gap
+SKU018-R014,SKU018,4,This brand does not highlight the key feature in the title.,2026-03-03,competitor_gap
+SKU018-R015,SKU018,4,Competitor has clearer battery info and better comparison images.,2026-03-14,competitor_gap
+SKU018-R016,SKU018,4,Competitor has clearer battery info and better comparison images.,2026-03-27,competitor_gap
+SKU018-R017,SKU018,5,This brand does not highlight the key feature in the title.,2026-03-27,competitor_gap
+SKU018-R018,SKU018,4,Competitor has clearer battery info and better comparison images.,2026-01-15,competitor_gap
+SKU018-R019,SKU018,5,This brand does not highlight the key feature in the title.,2026-01-03,competitor_gap
+SKU018-R020,SKU018,4,Competitor has clearer battery info and better comparison images.,2026-01-26,competitor_gap
+SKU018-R021,SKU018,4,Other listing explains use cases better.,2026-03-27,competitor_gap
+SKU018-R022,SKU018,5,Competitor has clearer battery info and better comparison images.,2026-02-13,competitor_gap
+SKU018-R023,SKU018,5,Other listing explains use cases better.,2026-02-11,competitor_gap
+SKU018-R024,SKU018,5,Competitor has clearer battery info and better comparison images.,2026-03-04,competitor_gap
+SKU018-R025,SKU018,4,This brand does not highlight the key feature in the title.,2026-03-24,competitor_gap
+SKU018-R026,SKU018,4,This brand does not highlight the key feature in the title.,2026-03-19,competitor_gap
+SKU018-R027,SKU018,4,Competitor has clearer battery info and better comparison images.,2026-02-17,competitor_gap
+SKU018-R028,SKU018,5,Competitor has clearer battery info and better comparison images.,2026-03-10,competitor_gap
+SKU018-R029,SKU018,4,This brand does not highlight the key feature in the title.,2026-02-25,competitor_gap
+SKU018-R030,SKU018,5,Other listing explains use cases better.,2026-02-27,competitor_gap
+SKU018-R031,SKU018,4,This brand does not highlight the key feature in the title.,2026-02-06,competitor_gap
+SKU018-R032,SKU018,4,This brand does not highlight the key feature in the title.,2026-01-24,competitor_gap
+SKU018-R033,SKU018,5,Other listing explains use cases better.,2026-03-05,competitor_gap
+SKU018-R034,SKU018,5,Other listing explains use cases better.,2026-01-18,competitor_gap
+SKU018-R035,SKU018,4,This brand does not highlight the key feature in the title.,2026-01-02,competitor_gap
+SKU018-R036,SKU018,5,Competitor has clearer battery info and better comparison images.,2026-03-18,competitor_gap
+SKU018-R037,SKU018,5,Competitor has clearer battery info and better comparison images.,2026-01-24,competitor_gap
+SKU018-R038,SKU018,5,This brand does not highlight the key feature in the title.,2026-01-14,competitor_gap
+SKU018-R039,SKU018,4,This brand does not highlight the key feature in the title.,2026-01-06,competitor_gap
+SKU018-R040,SKU018,5,Competitor has clearer battery info and better comparison images.,2026-01-04,competitor_gap
+SKU019-R001,SKU019,3,I almost skipped this item because the title was confusing.,2026-02-19,ctr_drop
+SKU019-R002,SKU019,3,Main image looks plain compared with other brands.,2026-01-13,ctr_drop
+SKU019-R003,SKU019,2,Main image looks plain compared with other brands.,2026-02-19,ctr_drop
+SKU019-R004,SKU019,1,Main image looks plain compared with other brands.,2026-03-09,ctr_drop
+SKU019-R005,SKU019,1,I almost skipped this item because the title was confusing.,2026-03-13,ctr_drop
+SKU019-R006,SKU019,2,I almost skipped this item because the title was confusing.,2026-02-26,ctr_drop
+SKU019-R007,SKU019,4,I almost skipped this item because the title was confusing.,2026-03-05,ctr_drop
+SKU019-R008,SKU019,4,I almost skipped this item because the title was confusing.,2026-01-03,ctr_drop
+SKU019-R009,SKU019,5,Main image looks plain compared with other brands.,2026-01-05,ctr_drop
+SKU019-R010,SKU019,4,"The product is fine, but the pictures did not show the real size clearly.",2026-02-20,ctr_drop
+SKU019-R011,SKU019,4,Main image looks plain compared with other brands.,2026-03-08,ctr_drop
+SKU019-R012,SKU019,5,I almost skipped this item because the title was confusing.,2026-03-04,ctr_drop
+SKU019-R013,SKU019,5,I almost skipped this item because the title was confusing.,2026-02-07,ctr_drop
+SKU019-R014,SKU019,4,Main image looks plain compared with other brands.,2026-03-27,ctr_drop
+SKU019-R015,SKU019,4,I almost skipped this item because the title was confusing.,2026-01-02,ctr_drop
+SKU019-R016,SKU019,4,"The product is fine, but the pictures did not show the real size clearly.",2026-01-21,ctr_drop
+SKU019-R017,SKU019,4,Main image looks plain compared with other brands.,2026-03-05,ctr_drop
+SKU019-R018,SKU019,4,"The product is fine, but the pictures did not show the real size clearly.",2026-02-06,ctr_drop
+SKU019-R019,SKU019,5,Main image looks plain compared with other brands.,2026-03-19,ctr_drop
+SKU019-R020,SKU019,4,Main image looks plain compared with other brands.,2026-03-24,ctr_drop
+SKU019-R021,SKU019,5,Main image looks plain compared with other brands.,2026-01-07,ctr_drop
+SKU019-R022,SKU019,5,I almost skipped this item because the title was confusing.,2026-02-06,ctr_drop
+SKU019-R023,SKU019,5,"The product is fine, but the pictures did not show the real size clearly.",2026-03-05,ctr_drop
+SKU019-R024,SKU019,4,Main image looks plain compared with other brands.,2026-03-22,ctr_drop
+SKU019-R025,SKU019,5,Main image looks plain compared with other brands.,2026-01-24,ctr_drop
+SKU019-R026,SKU019,5,Main image looks plain compared with other brands.,2026-02-20,ctr_drop
+SKU019-R027,SKU019,4,Main image looks plain compared with other brands.,2026-01-13,ctr_drop
+SKU019-R028,SKU019,4,I almost skipped this item because the title was confusing.,2026-01-01,ctr_drop
+SKU019-R029,SKU019,5,"The product is fine, but the pictures did not show the real size clearly.",2026-01-20,ctr_drop
+SKU019-R030,SKU019,4,"The product is fine, but the pictures did not show the real size clearly.",2026-02-20,ctr_drop
+SKU019-R031,SKU019,4,Main image looks plain compared with other brands.,2026-03-17,ctr_drop
+SKU019-R032,SKU019,4,"The product is fine, but the pictures did not show the real size clearly.",2026-02-22,ctr_drop
+SKU019-R033,SKU019,4,"The product is fine, but the pictures did not show the real size clearly.",2026-03-21,ctr_drop
+SKU019-R034,SKU019,5,I almost skipped this item because the title was confusing.,2026-02-28,ctr_drop
+SKU019-R035,SKU019,5,"The product is fine, but the pictures did not show the real size clearly.",2026-01-26,ctr_drop
+SKU019-R036,SKU019,5,I almost skipped this item because the title was confusing.,2026-02-19,ctr_drop
+SKU019-R037,SKU019,4,Main image looks plain compared with other brands.,2026-02-05,ctr_drop
+SKU019-R038,SKU019,5,I almost skipped this item because the title was confusing.,2026-01-28,ctr_drop
+SKU019-R039,SKU019,5,"The product is fine, but the pictures did not show the real size clearly.",2026-03-18,ctr_drop
+SKU019-R040,SKU019,5,I almost skipped this item because the title was confusing.,2026-01-01,ctr_drop
+SKU020-R001,SKU020,2,The description misses warranty and material details.,2026-03-27,conversion_drop
+SKU020-R002,SKU020,2,The description misses warranty and material details.,2026-03-15,conversion_drop
+SKU020-R003,SKU020,3,I hesitated because there were not enough trust details.,2026-02-25,conversion_drop
+SKU020-R004,SKU020,2,Price feels a bit high for what is included.,2026-02-22,conversion_drop
+SKU020-R005,SKU020,3,I hesitated because there were not enough trust details.,2026-01-16,conversion_drop
+SKU020-R006,SKU020,2,Price feels a bit high for what is included.,2026-01-13,conversion_drop
+SKU020-R007,SKU020,4,The description misses warranty and material details.,2026-03-23,conversion_drop
+SKU020-R008,SKU020,5,Price feels a bit high for what is included.,2026-02-12,conversion_drop
+SKU020-R009,SKU020,4,The description misses warranty and material details.,2026-03-27,conversion_drop
+SKU020-R010,SKU020,4,I hesitated because there were not enough trust details.,2026-02-03,conversion_drop
+SKU020-R011,SKU020,5,I hesitated because there were not enough trust details.,2026-01-18,conversion_drop
+SKU020-R012,SKU020,5,Price feels a bit high for what is included.,2026-02-12,conversion_drop
+SKU020-R013,SKU020,5,Price feels a bit high for what is included.,2026-01-24,conversion_drop
+SKU020-R014,SKU020,4,The description misses warranty and material details.,2026-02-24,conversion_drop
+SKU020-R015,SKU020,4,Price feels a bit high for what is included.,2026-03-08,conversion_drop
+SKU020-R016,SKU020,4,I hesitated because there were not enough trust details.,2026-01-07,conversion_drop
+SKU020-R017,SKU020,5,Price feels a bit high for what is included.,2026-01-25,conversion_drop
+SKU020-R018,SKU020,4,Price feels a bit high for what is included.,2026-01-22,conversion_drop
+SKU020-R019,SKU020,5,The description misses warranty and material details.,2026-03-01,conversion_drop
+SKU020-R020,SKU020,4,The description misses warranty and material details.,2026-02-12,conversion_drop
+SKU020-R021,SKU020,5,The description misses warranty and material details.,2026-02-19,conversion_drop
+SKU020-R022,SKU020,5,I hesitated because there were not enough trust details.,2026-01-25,conversion_drop
+SKU020-R023,SKU020,5,The description misses warranty and material details.,2026-02-08,conversion_drop
+SKU020-R024,SKU020,4,The description misses warranty and material details.,2026-01-17,conversion_drop
+SKU020-R025,SKU020,5,I hesitated because there were not enough trust details.,2026-03-02,conversion_drop
+SKU020-R026,SKU020,5,The description misses warranty and material details.,2026-02-28,conversion_drop
+SKU020-R027,SKU020,4,The description misses warranty and material details.,2026-02-04,conversion_drop
+SKU020-R028,SKU020,5,The description misses warranty and material details.,2026-02-23,conversion_drop
+SKU020-R029,SKU020,4,Price feels a bit high for what is included.,2026-03-07,conversion_drop
+SKU020-R030,SKU020,4,I hesitated because there were not enough trust details.,2026-02-12,conversion_drop
+SKU020-R031,SKU020,5,The description misses warranty and material details.,2026-01-18,conversion_drop
+SKU020-R032,SKU020,4,I hesitated because there were not enough trust details.,2026-02-16,conversion_drop
+SKU020-R033,SKU020,5,The description misses warranty and material details.,2026-02-06,conversion_drop
+SKU020-R034,SKU020,5,I hesitated because there were not enough trust details.,2026-01-14,conversion_drop
+SKU020-R035,SKU020,5,The description misses warranty and material details.,2026-02-28,conversion_drop
+SKU020-R036,SKU020,5,I hesitated because there were not enough trust details.,2026-02-06,conversion_drop
+SKU020-R037,SKU020,4,The description misses warranty and material details.,2026-03-22,conversion_drop
+SKU020-R038,SKU020,4,Price feels a bit high for what is included.,2026-03-09,conversion_drop
+SKU020-R039,SKU020,5,Price feels a bit high for what is included.,2026-02-07,conversion_drop
+SKU020-R040,SKU020,4,Price feels a bit high for what is included.,2026-02-26,conversion_drop
